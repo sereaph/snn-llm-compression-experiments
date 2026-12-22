@@ -100,7 +100,7 @@ softmax 是跨位置指数归一化，脉冲域无对应实现。三条退路：
 | torch | **2.14.1+cu130**，`cuda_available=True`（CUDA Runtime 13.0） | 已由原 2.15.0+cpu 替换为 CUDA 版；cu130 对应 CUDA 13.0，与驱动 13.1 兼容 |
 | spikingjelly | 2.0.0 | 导入与 `activation_based` 正常；与 torch 2.14.1 的训练路径 API 兼容性未验证 |
 | 其他 | numpy 2.5.4、scipy 1.18.1、torchvision 0.29.1+cu130、torchaudio 2.11.0+cu130、modelscope 1.40.3、transformers 5.23.0、safetensors 0.8.0、accelerate 1.15.0 | — |
-| 模型目录 | 0.6B：`C:\Users\hp\models\qwen3-0.6b`，`model.safetensors` 1.50GB；1.7B：`D:\models\Qwen3-1.7B`，两分片合计 4.06GB（3,441,185,608 + 622,329,984 字节） | 1.7B 经 ModelScope 下载；HF 直连/hf-mirror 被限流，权重与缓存落 D 盘 |
+| 模型目录 | 0.6B：`C:\Users\user\models\qwen3-0.6b`，`model.safetensors` 1.50GB；1.7B：`D:\models\Qwen3-1.7B`，两分片合计 4.06GB（3,441,185,608 + 622,329,984 字节） | 1.7B 经 ModelScope 下载；HF 直连/hf-mirror 被限流，权重与缓存落 D 盘 |
 | 模型加载耗时 | 0.6B 30.3s（fp32，CPU）；1.7B 约 4s 载入 cuda:0（bf16，GPU） | 冷启动成本可接受 |
 
 ---

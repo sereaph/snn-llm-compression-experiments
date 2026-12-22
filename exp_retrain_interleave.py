@@ -19,8 +19,8 @@ import torch.nn as nn
 import torch.nn.functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MP = r"C:\Users\hp\models\qwen3-0.6b"
-BASE = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
+MP = r"C:\Users\user\models\qwen3-0.6b"
+BASE = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
 WDIR = BASE / "sub_weights"
 OUT = BASE / "exp_retrain_interleave.json"
 

@@ -29,7 +29,7 @@ from safetensors import safe_open
 from transformers import AutoTokenizer
 
 MP = r"D:\models\Qwen3-1.7B"
-BASE = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
+BASE = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
 OUT = BASE / "exp_e37_embed_profile.json"
 
 torch.set_num_threads(8)

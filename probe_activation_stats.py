@@ -3,7 +3,7 @@
 import time, json, torch, numpy as np
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MP = r"C:\Users\hp\models\qwen3-0.6b"
+MP = r"C:\Users\user\models\qwen3-0.6b"
 torch.set_num_threads(8)
 
 tok = AutoTokenizer.from_pretrained(MP)
@@ -60,7 +60,7 @@ print(f"[decode] ~{dec:.2f}s / token (CPU, batch1)", flush=True)
 
 for h in hs: h.remove()
 
-json.dump(stats, open(r"C:\Users\hp\Desktop\_snn_stats.json", "w"), indent=1)
+json.dump(stats, open(r"C:\Users\user\Desktop\_snn_stats.json", "w"), indent=1)
 
 def show(key, label):
     print(f"\n=== {label} ===")

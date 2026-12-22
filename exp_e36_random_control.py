@@ -29,7 +29,7 @@ import torch.nn.functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer, AutoConfig
 
 MP = r"D:\models\Qwen3-1.7B"
-BASE = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
+BASE = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
 PKG = BASE / "crippled_model"
 OUT = BASE / "exp_e36_random_control.json"
 BASE_LOGITS = BASE / "baseline_qwen17b_gpu_logits.pt"

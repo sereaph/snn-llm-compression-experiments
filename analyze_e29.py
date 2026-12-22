@@ -3,7 +3,7 @@
 ppl/相对变化/余弦/top5 与层级微基准提速。只做打印，不重跑实验、不产新文件。"""
 import json, pathlib
 
-BASE = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
+BASE = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
 d = json.load(open(BASE / "exp_e29_sequential.json", encoding="utf-8"))
 b = d["baseline"]
 print("baseline EN", round(b["EN"]["ppl"], 2), "ZH", round(b["ZH"]["ppl"], 2))

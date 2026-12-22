@@ -11,7 +11,7 @@ import torch
 import torch.nn.functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MP = r"C:\Users\hp\models\qwen3-0.6b"
+MP = r"C:\Users\user\models\qwen3-0.6b"
 torch.set_num_threads(8)
 torch.manual_seed(0)
 
@@ -123,6 +123,6 @@ cos_cross = F.cosine_similarity(a, lg2, dim=0).item()
 print(f"EN 与 ZH 末次词元 logits 余弦: {cos_cross:.4f} （应明显小于同上下文重复值）")
 results["cross_context_cosine"] = float(cos_cross)
 
-OUT = r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_repeat_results.json"
+OUT = r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_repeat_results.json"
 json.dump(results, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("saved", OUT)

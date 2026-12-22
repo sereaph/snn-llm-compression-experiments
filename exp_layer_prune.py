@@ -20,8 +20,8 @@ import torch.nn as nn
 import torch.nn.functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MP = r"C:\Users\hp\models\qwen3-0.6b"
-OUT = r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_layer_prune.json"
+MP = r"C:\Users\user\models\qwen3-0.6b"
+OUT = r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_layer_prune.json"
 torch.set_num_threads(8)
 torch.manual_seed(0)
 

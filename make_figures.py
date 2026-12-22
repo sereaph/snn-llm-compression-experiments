@@ -34,9 +34,9 @@ matplotlib.figure.Figure.savefig = _savefig
 
 
 DPI = 300
-OUT = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\figs_report")
+OUT = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility\figs_report")
 OUT.mkdir(parents=True, exist_ok=True)
-ST = json.load(open(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\activation_stats.json", encoding="utf-8"))
+ST = json.load(open(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility\activation_stats.json", encoding="utf-8"))
 
 L = list(range(28))
 neg = [ST[f"L{i:02d}.silu_out"]["frac_neg"] * 100 for i in L]

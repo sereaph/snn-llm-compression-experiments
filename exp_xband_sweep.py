@@ -18,7 +18,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MP = r"C:\Users\hp\models\qwen3-0.6b"
+MP = r"C:\Users\user\models\qwen3-0.6b"
 torch.set_num_threads(8)
 torch.manual_seed(0)
 
@@ -181,7 +181,7 @@ for label, arm, frac in targets:
           f"EN ppl={e['ppl']:10.2f} cos={e['cosine']:.4f} top5={e['top5_overlap']*100:3.0f}%  "
           f"ZH ppl={per['ZH']['ppl']:10.2f} cos={per['ZH']['cosine']:.4f}")
 
-OUT = r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_xband_sweep.json"
+OUT = r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_xband_sweep.json"
 json.dump(results, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---------- 曲线图 ----------
@@ -225,7 +225,7 @@ ax2.legend(fontsize=7)
 ax2.grid(True, ls=":", alpha=0.4)
 
 fig.tight_layout()
-FIG = r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\figs_report\fig6_xband_sweep.png"
+FIG = r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility\figs_report\fig6_xband_sweep.png"
 fig.savefig(FIG, dpi=300)
 print("\nsaved", OUT)
 print("saved", FIG)

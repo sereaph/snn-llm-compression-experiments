@@ -95,7 +95,7 @@
 1. 环境：Python 3.12，`pip install -r requirements.txt`；1.7B 实验需 CUDA（本机 RTX 4050 6GB，
    bf16 + eager 注意力）。
 2. **路径需要改**：脚本内的模型路径按本机固定写死（`D:\models\Qwen3-1.7B`、
-   `C:\Users\hp\models\qwen3-0.6b`）与项目根 `BASE`，迁移到其他机器时逐个替换即可。
+   `C:\Users\user\models\qwen3-0.6b`）与项目根 `BASE`，迁移到其他机器时逐个替换即可。
 3. 单条外部命令运行即可，脚本自带打印与落盘 JSON；`build_report_docx.py` 生成报告，
    目录域需用 Word 侧脚本刷新。
 

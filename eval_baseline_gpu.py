@@ -15,7 +15,7 @@ import torch.nn.functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 MP = r"D:\models\Qwen3-1.7B"
-BASE = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
+BASE = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
 OUT_JSON = BASE / "baseline_qwen17b_gpu.json"
 OUT_PT = BASE / "baseline_qwen17b_gpu_logits.pt"
 

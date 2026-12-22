@@ -34,7 +34,7 @@ import torch.nn.functional as F
 from safetensors import safe_open
 
 MP = r"D:\models\Qwen3-1.7B"
-BASE = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
+BASE = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
 DATA_DIR = BASE / "crippled_model" / "data"
 
 FIXED_PROMPTS = {

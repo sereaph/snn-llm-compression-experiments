@@ -12,7 +12,7 @@ from docx.enum.section import WD_SECTION
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-BASE = pathlib.Path(r"C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
+BASE = pathlib.Path(r"C:\Users\user\Doubao\chats\2026-11-14\new-chat\snn-feasibility")
 FIG = BASE / "figs_report"
 OUTDOC = pathlib.Path(os.environ.get("REPORT_OUT", str(BASE / "SNN可行性复盘报告.docx")))
 
