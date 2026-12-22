@@ -1,0 +1,53 @@
+loading tokenizer ...
+loading 1.7B (bf16, cuda, eager) ...
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 9/311 [00:00<00:03, 89.21it/s]
+Loading weights:   6%|▋         | 20/311 [00:00<00:04, 66.61it/s]
+Loading weights:  10%|█         | 32/311 [00:00<00:04, 69.60it/s]
+Loading weights:  14%|█▍        | 44/311 [00:00<00:03, 70.61it/s]
+Loading weights:  18%|█▊        | 55/311 [00:00<00:03, 67.38it/s]
+Loading weights:  22%|██▏       | 67/311 [00:00<00:03, 71.05it/s]
+Loading weights:  25%|██▍       | 77/311 [00:01<00:03, 68.73it/s]
+Loading weights:  28%|██▊       | 88/311 [00:01<00:02, 75.12it/s]
+Loading weights:  32%|███▏      | 98/311 [00:01<00:02, 77.38it/s]
+Loading weights:  34%|███▍      | 106/311 [00:01<00:02, 75.02it/s]
+Loading weights:  37%|███▋      | 114/311 [00:01<00:02, 69.82it/s]
+Loading weights:  39%|███▉      | 122/311 [00:01<00:02, 64.30it/s]
+Loading weights:  42%|████▏     | 132/311 [00:01<00:02, 64.49it/s]
+Loading weights:  46%|████▌     | 143/311 [00:02<00:02, 66.42it/s]
+Loading weights:  49%|████▉     | 153/311 [00:02<00:02, 70.81it/s]
+Loading weights:  52%|█████▏    | 161/311 [00:02<00:02, 63.63it/s]
+Loading weights:  56%|█████▋    | 175/311 [00:02<00:01, 70.74it/s]
+Loading weights:  59%|█████▉    | 185/311 [00:02<00:01, 72.19it/s]
+Loading weights:  62%|██████▏   | 193/311 [00:02<00:01, 73.01it/s]
+Loading weights:  65%|██████▍   | 201/311 [00:02<00:01, 66.53it/s]
+Loading weights:  68%|██████▊   | 210/311 [00:03<00:01, 67.06it/s]
+Loading weights:  70%|██████▉   | 217/311 [00:03<00:01, 60.57it/s]
+Loading weights:  75%|███████▍  | 232/311 [00:03<00:01, 71.70it/s]
+Loading weights:  78%|███████▊  | 242/311 [00:03<00:01, 66.97it/s]
+Loading weights:  82%|████████▏ | 254/311 [00:03<00:00, 66.49it/s]
+Loading weights:  85%|████████▍ | 263/311 [00:03<00:00, 65.38it/s]
+Loading weights:  88%|████████▊ | 274/311 [00:03<00:00, 68.38it/s]
+Loading weights:  92%|█████████▏| 285/311 [00:04<00:00, 73.52it/s]
+Loading weights:  95%|█████████▌| 296/311 [00:04<00:00, 67.67it/s]
+Loading weights: 100%|██████████| 311/311 [00:04<00:00, 71.24it/s]
+layers=28, hidden=2048, inter=6144, vocab=151936, teacher FFN=37,748,736
+capturing teacher corpus I/O ...
+corpus tokens per layer: 336
+
+===== layer 2 =====
+r=0.025 h=230   train_cos=0.229 val_cos=0.193 recon=0.127 EN ppl=9947967.3 ZH ppl=2906376.5
+r=0.05  h=461   train_cos=0.299 val_cos=0.238 recon=0.157 EN ppl=19739832.5 ZH ppl=1338246.4
+r=0.1   h=922   train_cos=0.334 val_cos=0.249 recon=0.157 EN ppl=7912580.7 ZH ppl=2402021.2
+r=0.17  h=1567  train_cos=0.330 val_cos=0.234 recon=0.133 EN ppl=2930.3 ZH ppl=918.7
+r=0.25  h=2304  train_cos=0.314 val_cos=0.216 recon=0.119 EN ppl=1430.5 ZH ppl=647.8
+
+===== layer 0 =====
+r=0.025 h=230   train_cos=0.688 val_cos=0.498 recon=0.268 EN ppl=211.5 ZH ppl=104358.8
+r=0.05  h=461   train_cos=0.809 val_cos=0.539 recon=0.287 EN ppl=152.0 ZH ppl=29297.5
+r=0.1   h=922   train_cos=0.895 val_cos=0.562 recon=0.291 EN ppl=166.9 ZH ppl=260838.3
+r=0.17  h=1567  train_cos=0.938 val_cos=0.570 recon=0.299 EN ppl=181.1 ZH ppl=129314.7
+r=0.25  h=2304  train_cos=0.957 val_cos=0.574 recon=0.301 EN ppl=199.3 ZH ppl=53778.7
+
+saved C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_e31_param_sweep.json

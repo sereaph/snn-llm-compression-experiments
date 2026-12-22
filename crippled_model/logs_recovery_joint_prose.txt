@@ -1,0 +1,24 @@
+[13:46:01] device=cuda:0 mode=joint max_steps=100 max_minutes=8.0
+[13:46:01] 已载入教师 logits：C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\crippled_model\checkpoints\teacher_prompt_logits.pt
+[13:46:01] 加载教师模型 ...
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   7%|▋         | 23/311 [00:00<00:01, 224.11it/s]Loading weights:  15%|█▍        | 46/311 [00:00<00:03, 85.33it/s] Loading weights:  19%|█▉        | 59/311 [00:00<00:03, 81.97it/s]Loading weights:  23%|██▎       | 70/311 [00:00<00:03, 77.49it/s]Loading weights:  25%|██▌       | 79/311 [00:00<00:03, 75.32it/s]Loading weights:  29%|██▊       | 89/311 [00:01<00:02, 77.33it/s]Loading weights:  32%|███▏      | 98/311 [00:01<00:03, 64.23it/s]Loading weights:  35%|███▌      | 110/311 [00:01<00:02, 71.78it/s]Loading weights:  39%|███▉      | 121/311 [00:01<00:02, 75.94it/s]Loading weights:  42%|████▏     | 130/311 [00:01<00:02, 74.29it/s]Loading weights:  44%|████▍     | 138/311 [00:01<00:03, 54.17it/s]Loading weights:  48%|████▊     | 148/311 [00:02<00:02, 62.73it/s]Loading weights:  50%|█████     | 156/311 [00:02<00:02, 62.02it/s]Loading weights:  53%|█████▎    | 164/311 [00:02<00:02, 64.89it/s]Loading weights:  55%|█████▌    | 172/311 [00:02<00:02, 64.37it/s]Loading weights:  58%|█████▊    | 179/311 [00:02<00:02, 61.46it/s]Loading weights:  60%|██████    | 188/311 [00:02<00:01, 67.20it/s]Loading weights:  63%|██████▎   | 197/311 [00:02<00:01, 66.83it/s]Loading weights:  66%|██████▌   | 204/311 [00:02<00:01, 61.48it/s]Loading weights:  68%|██████▊   | 211/311 [00:03<00:01, 60.03it/s]Loading weights:  70%|███████   | 219/311 [00:03<00:01, 60.49it/s]Loading weights:  74%|███████▍  | 231/311 [00:03<00:01, 68.67it/s]Loading weights:  77%|███████▋  | 238/311 [00:03<00:01, 61.98it/s]Loading weights:  79%|███████▉  | 245/311 [00:03<00:01, 62.00it/s]Loading weights:  81%|████████  | 252/311 [00:03<00:01, 54.91it/s]Loading weights:  85%|████████▍ | 263/311 [00:03<00:00, 60.42it/s]Loading weights:  88%|████████▊ | 273/311 [00:03<00:00, 69.33it/s]Loading weights:  90%|█████████ | 281/311 [00:04<00:00, 67.75it/s]Loading weights:  93%|█████████▎| 288/311 [00:04<00:00, 62.86it/s]Loading weights:  96%|█████████▌| 298/311 [00:04<00:00, 59.10it/s]Loading weights: 100%|██████████| 311/311 [00:04<00:00, 69.13it/s]
+[13:46:20] 残废结构已装配
+[13:46:20] 可训练参数 114,843,648（joint：全部 FFN/注意力学生 + 相邻 RMSNorm）
+[13:46:21] 训练前评测：{"EN": {"ce": 11.9701, "ppl": 157968.05, "tokens": 34, "logits_cosine": -0.3943, "top5_overlap": 0.2}, "ZH": {"ce": 11.704, "ppl": 121058.26, "tokens": 40, "logits_cosine": -0.5705, "top5_overlap": 0.2}}
+[13:46:23] 语料 2048 条，平均 126.8 tokens
+[13:46:24] step 1/100 loss=13.1164 gnorm=60.041 vram=4.68GB
+[13:46:27] step 5/100 loss=12.7805 gnorm=94.307 vram=4.68GB
+[13:46:31] step 10/100 loss=11.8989 gnorm=110.280 vram=4.68GB
+[13:46:31] step 10 评测：{"EN": {"ce": 11.5109, "ppl": 99801.71, "tokens": 34, "logits_cosine": -0.3781, "top5_overlap": 0.2}, "ZH": {"ce": 12.0057, "ppl": 163679.7, "tokens": 40, "logits_cosine": -0.5762, "top5_overlap": 0.0}}
+[13:46:35] step 15/100 loss=12.7350 gnorm=89.055 vram=4.68GB
+[13:46:38] step 20/100 loss=12.3059 gnorm=157.170 vram=4.68GB
+[13:46:39] step 20 评测：{"EN": {"ce": 11.1253, "ppl": 67866.74, "tokens": 34, "logits_cosine": -0.3621, "top5_overlap": 0.2}, "ZH": {"ce": 12.3105, "ppl": 222015.19, "tokens": 40, "logits_cosine": -0.5831, "top5_overlap": 0.0}}
+[13:46:42] step 25/100 loss=11.5320 gnorm=65.170 vram=4.68GB
+[13:46:46] step 30/100 loss=10.6346 gnorm=48.993 vram=4.68GB
+[13:46:46] step 30 评测：{"EN": {"ce": 10.8987, "ppl": 54103.7, "tokens": 34, "logits_cosine": -0.3521, "top5_overlap": 0.2}, "ZH": {"ce": 12.5181, "ppl": 273243.83, "tokens": 40, "logits_cosine": -0.5884, "top5_overlap": 0.0}}
+[13:46:50] step 35/100 loss=11.1845 gnorm=93.707 vram=4.68GB
+[13:46:54] step 40/100 loss=12.0046 gnorm=66.593 vram=4.68GB
+[13:46:54] step 40 评测：{"EN": {"ce": 10.7046, "ppl": 44559.99, "tokens": 34, "logits_cosine": -0.341, "top5_overlap": 0.2}, "ZH": {"ce": 12.7532, "ppl": 345661.69, "tokens": 40, "logits_cosine": -0.5927, "top5_overlap": 0.0}}
+[13:46:58] step 45/100 loss=10.6240 gnorm=66.241 vram=4.68GB
+[13:47:00] 急停：梯度爆炸 norm=1224.6
+[13:47:01] 急停后评测：{"EN": {"ce": 10.6564, "ppl": 42464.82, "tokens": 34, "logits_cosine": -0.3423, "top5_overlap": 0.2}, "ZH": {"ce": 12.6753, "ppl": 319747.31, "tokens": 40, "logits_cosine": -0.5933, "top5_overlap": 0.0}}

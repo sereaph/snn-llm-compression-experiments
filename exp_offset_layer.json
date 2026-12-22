@@ -1,0 +1,1125 @@
+{
+ "layer": 13,
+ "d": 1024,
+ "intermediate": 3072,
+ "vocab": 151936,
+ "real_stats": {
+  "tokens": 74,
+  "mean": 0.011107000522315502,
+  "std": 1.022420883178711,
+  "rms": 1.0224744081497192,
+  "neg_frac": 0.49792811274528503,
+  "per_dim_mean_absmax": 15.452539443969727,
+  "per_dim_std_min": 8.94710683496669e-06,
+  "per_dim_std_max": 5.636688709259033
+ },
+ "alpha": 0.3,
+ "epochs": 30,
+ "batch_size": 512,
+ "lr": 0.001,
+ "n_gen": 24,
+ "warmup": 1,
+ "hidden": 768,
+ "grid_w": 128,
+ "max_offset": 8.0,
+ "baseline": {
+  "EN": {
+   "prompt_tokens": 34,
+   "ppl": 84.01444838241082,
+   "ce_loss": 4.430988788604736,
+   "decode_ms_median": 128.2899932861328,
+   "decode_ms_mean": 130.49911499023438,
+   "tok_per_s": 7.6628875732421875,
+   "generated": " Instructions: \n- You are given a list of numbers, and you need to find the sum of all the numbers in"
+  },
+  "ZH": {
+   "prompt_tokens": 40,
+   "ppl": 107.51341629746405,
+   "ce_loss": 4.677615642547607,
+   "decode_ms_median": 128.8643035888672,
+   "decode_ms_mean": 129.97061157226562,
+   "tok_per_s": 7.694046974182129,
+   "generated": "Question\nThe following is a list of numbers: 1, 2, 3, 4, 5"
+  }
+ },
+ "baseline_microbench_ms": 2.2610034998797346,
+ "e23_plain_mlp_reference": {
+  "single": {
+   "kind": "trained",
+   "widths": [
+    768
+   ],
+   "params": 1572864,
+   "mac": 1572864,
+   "train": {
+    "finite_frac": 1.0,
+    "cosine": 0.9650636911392212,
+    "rel_l2": 0.2579171061515808,
+    "mse": 0.00898100808262825
+   },
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.509057879447937,
+    "rel_l2": 1.3300354480743408,
+    "mse": 0.08133593201637268
+   },
+   "real_heldout": {
+    "finite_frac": 1.0,
+    "cosine": 0.509057879447937,
+    "rel_l2": 1.3300354480743408,
+    "mse": 0.08133593201637268
+   },
+   "train_wall_s": 0.92,
+   "microbench_ms": 0.2324949999456294,
+   "microbench_speedup_vs_baseline": 10.164412139922154,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 86.82808506642024,
+     "ce_loss": 4.463930130004883,
+     "decode_ms_median": 154.1793975830078,
+     "decode_ms_mean": 151.2147979736328,
+     "tok_per_s": 6.613109588623047,
+     "generated": " Instructions: \nYou are given a list of numbers, and you need to find the sum of all the numbers in the",
+     "ppl_rel_vs_baseline": 0.033489914391897434,
+     "cosine": 0.7670865058898926,
+     "top5_overlap": 0.2333333333333333,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 148.32870483398438,
+     "decode_speedup": 0.9620526941942842
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 101.42333840621858,
+     "ce_loss": 4.619303226470947,
+     "decode_ms_median": 159.1938018798828,
+     "decode_ms_mean": 156.05984497070312,
+     "tok_per_s": 6.4077982902526855,
+     "generated": "Question\nThe question is: \"What is the value of the expression 2 + 3 + 4 + ",
+     "ppl_rel_vs_baseline": -0.05664481793040298,
+     "cosine": 0.5955617427825928,
+     "top5_overlap": 0.19166666666666665,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 146.62950134277344,
+     "decode_speedup": 0.9210754414509833
+    }
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_mse": 0.19995401799678802,
+     "val_cos": 0.19256873428821564,
+     "train_cos": 0.3335040509700775
+    },
+    {
+     "epoch": 2,
+     "train_mse": 0.146352618932724,
+     "val_cos": 0.2816565930843353,
+     "train_cos": 0.4951043426990509
+    },
+    {
+     "epoch": 3,
+     "train_mse": 0.1282743215560913,
+     "val_cos": 0.3300609588623047,
+     "train_cos": 0.58202064037323
+    },
+    {
+     "epoch": 4,
+     "train_mse": 0.11358797550201416,
+     "val_cos": 0.365143358707428,
+     "train_cos": 0.6469458937644958
+    },
+    {
+     "epoch": 5,
+     "train_mse": 0.10363525152206421,
+     "val_cos": 0.39237910509109497,
+     "train_cos": 0.697808027267456
+    },
+    {
+     "epoch": 6,
+     "train_mse": 0.09129977971315384,
+     "val_cos": 0.4124971330165863,
+     "train_cos": 0.7342926263809204
+    },
+    {
+     "epoch": 7,
+     "train_mse": 0.08432076126337051,
+     "val_cos": 0.42986297607421875,
+     "train_cos": 0.7638261914253235
+    },
+    {
+     "epoch": 8,
+     "train_mse": 0.07890219241380692,
+     "val_cos": 0.4439399838447571,
+     "train_cos": 0.7896588444709778
+    },
+    {
+     "epoch": 9,
+     "train_mse": 0.07228836417198181,
+     "val_cos": 0.45407092571258545,
+     "train_cos": 0.8120760917663574
+    },
+    {
+     "epoch": 10,
+     "train_mse": 0.0684133768081665,
+     "val_cos": 0.4615826904773712,
+     "train_cos": 0.831528902053833
+    },
+    {
+     "epoch": 11,
+     "train_mse": 0.06175948679447174,
+     "val_cos": 0.46714967489242554,
+     "train_cos": 0.8474919199943542
+    },
+    {
+     "epoch": 12,
+     "train_mse": 0.05766331031918526,
+     "val_cos": 0.47198283672332764,
+     "train_cos": 0.8612403869628906
+    },
+    {
+     "epoch": 13,
+     "train_mse": 0.055340349674224854,
+     "val_cos": 0.4773786664009094,
+     "train_cos": 0.8736198544502258
+    },
+    {
+     "epoch": 14,
+     "train_mse": 0.053168922662734985,
+     "val_cos": 0.4826556146144867,
+     "train_cos": 0.8847174644470215
+    },
+    {
+     "epoch": 15,
+     "train_mse": 0.04878294840455055,
+     "val_cos": 0.48680269718170166,
+     "train_cos": 0.8949637413024902
+    },
+    {
+     "epoch": 16,
+     "train_mse": 0.046697888523340225,
+     "val_cos": 0.48966825008392334,
+     "train_cos": 0.9039075374603271
+    },
+    {
+     "epoch": 17,
+     "train_mse": 0.04469432681798935,
+     "val_cos": 0.49196746945381165,
+     "train_cos": 0.9116621613502502
+    },
+    {
+     "epoch": 18,
+     "train_mse": 0.04333224520087242,
+     "val_cos": 0.4939294457435608,
+     "train_cos": 0.9189266562461853
+    },
+    {
+     "epoch": 19,
+     "train_mse": 0.039839185774326324,
+     "val_cos": 0.49604833126068115,
+     "train_cos": 0.9254010915756226
+    },
+    {
+     "epoch": 20,
+     "train_mse": 0.03815838694572449,
+     "val_cos": 0.49749305844306946,
+     "train_cos": 0.9311332702636719
+    },
+    {
+     "epoch": 21,
+     "train_mse": 0.03757345303893089,
+     "val_cos": 0.49864673614501953,
+     "train_cos": 0.9360374212265015
+    },
+    {
+     "epoch": 22,
+     "train_mse": 0.03585540130734444,
+     "val_cos": 0.5000805258750916,
+     "train_cos": 0.940474808216095
+    },
+    {
+     "epoch": 23,
+     "train_mse": 0.03505021333694458,
+     "val_cos": 0.5027475953102112,
+     "train_cos": 0.945038914680481
+    },
+    {
+     "epoch": 24,
+     "train_mse": 0.03416655585169792,
+     "val_cos": 0.5050817131996155,
+     "train_cos": 0.9489019513130188
+    },
+    {
+     "epoch": 25,
+     "train_mse": 0.03282614424824715,
+     "val_cos": 0.5062817335128784,
+     "train_cos": 0.9521353244781494
+    },
+    {
+     "epoch": 26,
+     "train_mse": 0.0317743718624115,
+     "val_cos": 0.5060569643974304,
+     "train_cos": 0.954993486404419
+    },
+    {
+     "epoch": 27,
+     "train_mse": 0.03145827353000641,
+     "val_cos": 0.5058701634407043,
+     "train_cos": 0.9575373530387878
+    },
+    {
+     "epoch": 28,
+     "train_mse": 0.03057197667658329,
+     "val_cos": 0.506377100944519,
+     "train_cos": 0.9603474736213684
+    },
+    {
+     "epoch": 29,
+     "train_mse": 0.029808130115270615,
+     "val_cos": 0.507736086845398,
+     "train_cos": 0.9630064964294434
+    },
+    {
+     "epoch": 30,
+     "train_mse": 0.029531382024288177,
+     "val_cos": 0.509057879447937,
+     "train_cos": 0.9650636911392212
+    }
+   ]
+  },
+  "two": {
+   "kind": "trained",
+   "widths": [
+    595,
+    595
+   ],
+   "params": 1572585,
+   "mac": 1572585,
+   "train": {
+    "finite_frac": 1.0,
+    "cosine": 0.9440634250640869,
+    "rel_l2": 0.3235323131084442,
+    "mse": 0.01411147229373455
+   },
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.528578519821167,
+    "rel_l2": 0.9906371235847473,
+    "mse": 0.0771629586815834
+   },
+   "real_heldout": {
+    "finite_frac": 1.0,
+    "cosine": 0.528578519821167,
+    "rel_l2": 0.9906371235847473,
+    "mse": 0.0771629586815834
+   },
+   "train_wall_s": 0.89,
+   "microbench_ms": 0.23403699990012683,
+   "microbench_speedup_vs_baseline": 10.097441861445068,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 84.93315119222314,
+     "ce_loss": 4.441864490509033,
+     "decode_ms_median": 150.82391357421875,
+     "decode_ms_mean": 148.10557556152344,
+     "tok_per_s": 6.7519402503967285,
+     "generated": " Instructions\n- The user will be given a list of numbers, and you need to find the sum of all the numbers",
+     "ppl_rel_vs_baseline": 0.010935057332408257,
+     "cosine": 0.726881206035614,
+     "top5_overlap": 0.15,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 148.32870483398438,
+     "decode_speedup": 0.98345614643525
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 103.62257137852949,
+     "ce_loss": 4.6407551765441895,
+     "decode_ms_median": 151.66441345214844,
+     "decode_ms_mean": 146.74017333984375,
+     "tok_per_s": 6.8147664070129395,
+     "generated": "Question\nThe question is to find the value of the expression $ \\frac{1}{2} \\left( \\",
+     "ppl_rel_vs_baseline": -0.03618938968667426,
+     "cosine": 0.6488315463066101,
+     "top5_overlap": 0.225,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 146.62950134277344,
+     "decode_speedup": 0.9668022841036236
+    }
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_mse": 0.16708263754844666,
+     "val_cos": 0.22165508568286896,
+     "train_cos": 0.35284996032714844
+    },
+    {
+     "epoch": 2,
+     "train_mse": 0.1480952352285385,
+     "val_cos": 0.2889847755432129,
+     "train_cos": 0.45345982909202576
+    },
+    {
+     "epoch": 3,
+     "train_mse": 0.13510359823703766,
+     "val_cos": 0.3236643671989441,
+     "train_cos": 0.5065420269966125
+    },
+    {
+     "epoch": 4,
+     "train_mse": 0.1253524124622345,
+     "val_cos": 0.36048415303230286,
+     "train_cos": 0.5728136897087097
+    },
+    {
+     "epoch": 5,
+     "train_mse": 0.1129254624247551,
+     "val_cos": 0.3898005485534668,
+     "train_cos": 0.625735342502594
+    },
+    {
+     "epoch": 6,
+     "train_mse": 0.10669834166765213,
+     "val_cos": 0.41018009185791016,
+     "train_cos": 0.6580266356468201
+    },
+    {
+     "epoch": 7,
+     "train_mse": 0.10002423822879791,
+     "val_cos": 0.42563971877098083,
+     "train_cos": 0.6856113076210022
+    },
+    {
+     "epoch": 8,
+     "train_mse": 0.09380441904067993,
+     "val_cos": 0.4398561120033264,
+     "train_cos": 0.713618278503418
+    },
+    {
+     "epoch": 9,
+     "train_mse": 0.0876743495464325,
+     "val_cos": 0.45460936427116394,
+     "train_cos": 0.7409092783927917
+    },
+    {
+     "epoch": 10,
+     "train_mse": 0.08188149333000183,
+     "val_cos": 0.4657157063484192,
+     "train_cos": 0.7643858194351196
+    },
+    {
+     "epoch": 11,
+     "train_mse": 0.07627492398023605,
+     "val_cos": 0.4735111594200134,
+     "train_cos": 0.7831255793571472
+    },
+    {
+     "epoch": 12,
+     "train_mse": 0.0707801952958107,
+     "val_cos": 0.48097071051597595,
+     "train_cos": 0.8002755045890808
+    },
+    {
+     "epoch": 13,
+     "train_mse": 0.06913204491138458,
+     "val_cos": 0.48691949248313904,
+     "train_cos": 0.8143911361694336
+    },
+    {
+     "epoch": 14,
+     "train_mse": 0.06464805454015732,
+     "val_cos": 0.4929426610469818,
+     "train_cos": 0.8279901742935181
+    },
+    {
+     "epoch": 15,
+     "train_mse": 0.06076880544424057,
+     "val_cos": 0.49944868683815,
+     "train_cos": 0.841838002204895
+    },
+    {
+     "epoch": 16,
+     "train_mse": 0.058912262320518494,
+     "val_cos": 0.5048733353614807,
+     "train_cos": 0.8538246154785156
+    },
+    {
+     "epoch": 17,
+     "train_mse": 0.054557956755161285,
+     "val_cos": 0.5095342397689819,
+     "train_cos": 0.865014910697937
+    },
+    {
+     "epoch": 18,
+     "train_mse": 0.05256853252649307,
+     "val_cos": 0.5129910111427307,
+     "train_cos": 0.8749801516532898
+    },
+    {
+     "epoch": 19,
+     "train_mse": 0.04998110979795456,
+     "val_cos": 0.5149551033973694,
+     "train_cos": 0.8840113878250122
+    },
+    {
+     "epoch": 20,
+     "train_mse": 0.04785580560564995,
+     "val_cos": 0.516072154045105,
+     "train_cos": 0.8920368552207947
+    },
+    {
+     "epoch": 21,
+     "train_mse": 0.0451936349272728,
+     "val_cos": 0.517960786819458,
+     "train_cos": 0.8995491862297058
+    },
+    {
+     "epoch": 22,
+     "train_mse": 0.04405568540096283,
+     "val_cos": 0.5214497447013855,
+     "train_cos": 0.9067680239677429
+    },
+    {
+     "epoch": 23,
+     "train_mse": 0.0411340594291687,
+     "val_cos": 0.5245776772499084,
+     "train_cos": 0.9130744934082031
+    },
+    {
+     "epoch": 24,
+     "train_mse": 0.03985830023884773,
+     "val_cos": 0.5265979766845703,
+     "train_cos": 0.9187720417976379
+    },
+    {
+     "epoch": 25,
+     "train_mse": 0.03856176510453224,
+     "val_cos": 0.5273463726043701,
+     "train_cos": 0.9238046407699585
+    },
+    {
+     "epoch": 26,
+     "train_mse": 0.03788664564490318,
+     "val_cos": 0.5274764895439148,
+     "train_cos": 0.9285260438919067
+    },
+    {
+     "epoch": 27,
+     "train_mse": 0.03709142655134201,
+     "val_cos": 0.5278934240341187,
+     "train_cos": 0.9327753186225891
+    },
+    {
+     "epoch": 28,
+     "train_mse": 0.03500822186470032,
+     "val_cos": 0.5280819535255432,
+     "train_cos": 0.9367486238479614
+    },
+    {
+     "epoch": 29,
+     "train_mse": 0.03393547236919403,
+     "val_cos": 0.528103768825531,
+     "train_cos": 0.940555989742279
+    },
+    {
+     "epoch": 30,
+     "train_mse": 0.032840240746736526,
+     "val_cos": 0.528578519821167,
+     "train_cos": 0.9440634250640869
+    }
+   ]
+  },
+  "three": {
+   "kind": "trained",
+   "widths": [
+    512,
+    512,
+    512
+   ],
+   "params": 1572864,
+   "mac": 1572864,
+   "train": {
+    "finite_frac": 1.0,
+    "cosine": 0.8941353559494019,
+    "rel_l2": 0.4391023814678192,
+    "mse": 0.025963623076677322
+   },
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.5153955221176147,
+    "rel_l2": 0.906092643737793,
+    "mse": 0.079789899289608
+   },
+   "real_heldout": {
+    "finite_frac": 1.0,
+    "cosine": 0.5153955221176147,
+    "rel_l2": 0.906092643737793,
+    "mse": 0.079789899289608
+   },
+   "train_wall_s": 0.97,
+   "microbench_ms": 0.28455199993913993,
+   "microbench_speedup_vs_baseline": 8.304896821754872,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 84.19347209492538,
+     "ce_loss": 4.433117389678955,
+     "decode_ms_median": 153.35308837890625,
+     "decode_ms_mean": 153.62765502929688,
+     "tok_per_s": 6.509244918823242,
+     "generated": " Instructions\n- The user will be given a list of numbers, and you need to find the sum of all the numbers",
+     "ppl_rel_vs_baseline": 0.002130868153769179,
+     "cosine": 0.7281940579414368,
+     "top5_overlap": 0.15,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 148.32870483398438,
+     "decode_speedup": 0.9672365023878255
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 99.17118855775301,
+     "ce_loss": 4.5968475341796875,
+     "decode_ms_median": 151.20230102539062,
+     "decode_ms_mean": 153.58773803710938,
+     "tok_per_s": 6.510936260223389,
+     "generated": "Question\nThe question is: \"The following is a list of numbers: 1, 2, 3,",
+     "ppl_rel_vs_baseline": -0.0775924347583754,
+     "cosine": 0.6400778293609619,
+     "top5_overlap": 0.20833333333333334,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 146.62950134277344,
+     "decode_speedup": 0.9697570761052816
+    }
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_mse": 0.16260814666748047,
+     "val_cos": 0.1856803297996521,
+     "train_cos": 0.29702916741371155
+    },
+    {
+     "epoch": 2,
+     "train_mse": 0.15455828607082367,
+     "val_cos": 0.24436300992965698,
+     "train_cos": 0.3723509609699249
+    },
+    {
+     "epoch": 3,
+     "train_mse": 0.1474495530128479,
+     "val_cos": 0.27008551359176636,
+     "train_cos": 0.4037081301212311
+    },
+    {
+     "epoch": 4,
+     "train_mse": 0.13914260268211365,
+     "val_cos": 0.3151114284992218,
+     "train_cos": 0.47860175371170044
+    },
+    {
+     "epoch": 5,
+     "train_mse": 0.13016527891159058,
+     "val_cos": 0.3405299186706543,
+     "train_cos": 0.5293064117431641
+    },
+    {
+     "epoch": 6,
+     "train_mse": 0.1203836053609848,
+     "val_cos": 0.358029305934906,
+     "train_cos": 0.5587089657783508
+    },
+    {
+     "epoch": 7,
+     "train_mse": 0.116363026201725,
+     "val_cos": 0.37378233671188354,
+     "train_cos": 0.5856632590293884
+    },
+    {
+     "epoch": 8,
+     "train_mse": 0.11277896910905838,
+     "val_cos": 0.3912985920906067,
+     "train_cos": 0.6176401376724243
+    },
+    {
+     "epoch": 9,
+     "train_mse": 0.10578092187643051,
+     "val_cos": 0.40788576006889343,
+     "train_cos": 0.6463566422462463
+    },
+    {
+     "epoch": 10,
+     "train_mse": 0.10197616368532181,
+     "val_cos": 0.42256227135658264,
+     "train_cos": 0.6699143648147583
+    },
+    {
+     "epoch": 11,
+     "train_mse": 0.09517335146665573,
+     "val_cos": 0.43687644600868225,
+     "train_cos": 0.6903254389762878
+    },
+    {
+     "epoch": 12,
+     "train_mse": 0.08992568403482437,
+     "val_cos": 0.4478112757205963,
+     "train_cos": 0.7078675031661987
+    },
+    {
+     "epoch": 13,
+     "train_mse": 0.08856532722711563,
+     "val_cos": 0.45694878697395325,
+     "train_cos": 0.7242038249969482
+    },
+    {
+     "epoch": 14,
+     "train_mse": 0.08464089035987854,
+     "val_cos": 0.4646765887737274,
+     "train_cos": 0.7385194897651672
+    },
+    {
+     "epoch": 15,
+     "train_mse": 0.08001159131526947,
+     "val_cos": 0.4707913398742676,
+     "train_cos": 0.7527925372123718
+    },
+    {
+     "epoch": 16,
+     "train_mse": 0.07682368904352188,
+     "val_cos": 0.4754545986652374,
+     "train_cos": 0.7668792009353638
+    },
+    {
+     "epoch": 17,
+     "train_mse": 0.07462596893310547,
+     "val_cos": 0.48021572828292847,
+     "train_cos": 0.7804305553436279
+    },
+    {
+     "epoch": 18,
+     "train_mse": 0.07198318094015121,
+     "val_cos": 0.4847208857536316,
+     "train_cos": 0.7928689122200012
+    },
+    {
+     "epoch": 19,
+     "train_mse": 0.0677243247628212,
+     "val_cos": 0.4894956052303314,
+     "train_cos": 0.8044968843460083
+    },
+    {
+     "epoch": 20,
+     "train_mse": 0.06469789147377014,
+     "val_cos": 0.4932869076728821,
+     "train_cos": 0.8155543804168701
+    },
+    {
+     "epoch": 21,
+     "train_mse": 0.06388159096240997,
+     "val_cos": 0.4967147409915924,
+     "train_cos": 0.8259060382843018
+    },
+    {
+     "epoch": 22,
+     "train_mse": 0.05988803878426552,
+     "val_cos": 0.4991592764854431,
+     "train_cos": 0.8357269763946533
+    },
+    {
+     "epoch": 23,
+     "train_mse": 0.05824435129761696,
+     "val_cos": 0.5015419125556946,
+     "train_cos": 0.8447759747505188
+    },
+    {
+     "epoch": 24,
+     "train_mse": 0.0563807487487793,
+     "val_cos": 0.5047445893287659,
+     "train_cos": 0.8532745838165283
+    },
+    {
+     "epoch": 25,
+     "train_mse": 0.054087989032268524,
+     "val_cos": 0.507934033870697,
+     "train_cos": 0.861777663230896
+    },
+    {
+     "epoch": 26,
+     "train_mse": 0.051472995430231094,
+     "val_cos": 0.5098288655281067,
+     "train_cos": 0.8688775300979614
+    },
+    {
+     "epoch": 27,
+     "train_mse": 0.05061240866780281,
+     "val_cos": 0.5117897987365723,
+     "train_cos": 0.875758707523346
+    },
+    {
+     "epoch": 28,
+     "train_mse": 0.048320867121219635,
+     "val_cos": 0.5128503441810608,
+     "train_cos": 0.8825523257255554
+    },
+    {
+     "epoch": 29,
+     "train_mse": 0.04698096215724945,
+     "val_cos": 0.5137941241264343,
+     "train_cos": 0.8887643218040466
+    },
+    {
+     "epoch": 30,
+     "train_mse": 0.0454835407435894,
+     "val_cos": 0.5153955221176147,
+     "train_cos": 0.8941353559494019
+    }
+   ]
+  },
+  "ctrl": {
+   "kind": "control",
+   "widths": [
+    768
+   ],
+   "params": 1572864,
+   "mac": 1572864,
+   "train": null,
+   "val": null,
+   "real_heldout": {
+    "finite_frac": 1.0,
+    "cosine": -0.012262408621609211,
+    "rel_l2": 1.3004857301712036,
+    "mse": 0.16399314999580383
+   },
+   "train_wall_s": 0.0,
+   "microbench_ms": 0.27433399998699315,
+   "microbench_speedup_vs_baseline": 8.614225724957898,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 82.53660263489661,
+     "ce_loss": 4.413241863250732,
+     "decode_ms_median": 156.46250915527344,
+     "decode_ms_mean": 154.63177490234375,
+     "tok_per_s": 6.466976165771484,
+     "generated": " Instructions\n\nYou are given a list of numbers, and you need to find the sum of all the numbers in the list",
+     "ppl_rel_vs_baseline": -0.017590376131346584,
+     "cosine": 0.6949846148490906,
+     "top5_overlap": 0.13333333333333333,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 148.32870483398438,
+     "decode_speedup": 0.9480143558658063
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 99.4696489497388,
+     "ce_loss": 4.599852561950684,
+     "decode_ms_median": 153.66029357910156,
+     "decode_ms_mean": 158.1876678466797,
+     "tok_per_s": 6.321605205535889,
+     "generated": "Question\nThe following is a list of numbers: 1, 2, 3, 4, 5",
+     "ppl_rel_vs_baseline": -0.07481640547510889,
+     "cosine": 0.9884170889854431,
+     "top5_overlap": 0.9083333333333333,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 146.62950134277344,
+     "decode_speedup": 0.9542445737114982
+    }
+   },
+   "history": []
+  }
+ },
+ "routes": {
+  "off": {
+   "kind": "trained",
+   "axis": "ch",
+   "params": 1574145,
+   "mac": 1572864,
+   "train": {
+    "finite_frac": 1.0,
+    "cosine": 0.9642084240913391,
+    "rel_l2": 0.2599598169326782,
+    "mse": 0.0091219088062644
+   },
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.5051392912864685,
+    "rel_l2": 1.3986468315124512,
+    "mse": 0.07997201383113861
+   },
+   "real_heldout": {
+    "finite_frac": 1.0,
+    "cosine": 0.5051392912864685,
+    "rel_l2": 1.3986468315124512,
+    "mse": 0.07997201383113861
+   },
+   "train_wall_s": 0.87,
+   "microbench_ms": 0.5106789999990724,
+   "microbench_speedup_vs_baseline": 4.4274456162948574,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 86.66011075100104,
+     "ce_loss": 4.46199369430542,
+     "decode_ms_median": 134.08639526367188,
+     "decode_ms_mean": 133.98965454101562,
+     "tok_per_s": 7.463263034820557,
+     "generated": " Instructions\n\nYou are given a list of numbers, and you need to find the sum of all the numbers in the list",
+     "ppl_rel_vs_baseline": 0.031490564058075945,
+     "cosine": 0.6962009072303772,
+     "top5_overlap": 0.125,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 128.2899932861328,
+     "decode_speedup": 0.9567711402328265
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 100.74357146870375,
+     "ce_loss": 4.612578392028809,
+     "decode_ms_median": 131.0797882080078,
+     "decode_ms_mean": 132.9005584716797,
+     "tok_per_s": 7.524422645568848,
+     "generated": "Question\nThe question is: \"What is the value of the expression 2^2 + 2^2 +",
+     "ppl_rel_vs_baseline": -0.062967442221627,
+     "cosine": 0.5645140409469604,
+     "top5_overlap": 0.26666666666666666,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 128.8643035888672,
+     "decode_speedup": 0.983098198056096
+    }
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_mse": 0.17866739630699158,
+     "val_cos": 0.21019458770751953,
+     "train_cos": 0.36796239018440247
+    },
+    {
+     "epoch": 2,
+     "train_mse": 0.14154253900051117,
+     "val_cos": 0.3010525405406952,
+     "train_cos": 0.5144113302230835
+    },
+    {
+     "epoch": 3,
+     "train_mse": 0.12412361055612564,
+     "val_cos": 0.3469151258468628,
+     "train_cos": 0.5928894281387329
+    },
+    {
+     "epoch": 4,
+     "train_mse": 0.11253830045461655,
+     "val_cos": 0.3738366365432739,
+     "train_cos": 0.653303861618042
+    },
+    {
+     "epoch": 5,
+     "train_mse": 0.10141181200742722,
+     "val_cos": 0.391683965921402,
+     "train_cos": 0.7026456594467163
+    },
+    {
+     "epoch": 6,
+     "train_mse": 0.0919199213385582,
+     "val_cos": 0.40536388754844666,
+     "train_cos": 0.7382786273956299
+    },
+    {
+     "epoch": 7,
+     "train_mse": 0.08185005933046341,
+     "val_cos": 0.41852453351020813,
+     "train_cos": 0.7655242681503296
+    },
+    {
+     "epoch": 8,
+     "train_mse": 0.0761212632060051,
+     "val_cos": 0.43222054839134216,
+     "train_cos": 0.7899631857872009
+    },
+    {
+     "epoch": 9,
+     "train_mse": 0.070911705493927,
+     "val_cos": 0.44403690099716187,
+     "train_cos": 0.8119229078292847
+    },
+    {
+     "epoch": 10,
+     "train_mse": 0.0657803937792778,
+     "val_cos": 0.4523150622844696,
+     "train_cos": 0.8311777710914612
+    },
+    {
+     "epoch": 11,
+     "train_mse": 0.062327563762664795,
+     "val_cos": 0.45768073201179504,
+     "train_cos": 0.8472461104393005
+    },
+    {
+     "epoch": 12,
+     "train_mse": 0.05921141058206558,
+     "val_cos": 0.4631470739841461,
+     "train_cos": 0.8608914017677307
+    },
+    {
+     "epoch": 13,
+     "train_mse": 0.05639663711190224,
+     "val_cos": 0.46841344237327576,
+     "train_cos": 0.872516930103302
+    },
+    {
+     "epoch": 14,
+     "train_mse": 0.05047888681292534,
+     "val_cos": 0.47354522347450256,
+     "train_cos": 0.8830446600914001
+    },
+    {
+     "epoch": 15,
+     "train_mse": 0.048773594200611115,
+     "val_cos": 0.4775579273700714,
+     "train_cos": 0.8930859565734863
+    },
+    {
+     "epoch": 16,
+     "train_mse": 0.04657778888940811,
+     "val_cos": 0.4810713827610016,
+     "train_cos": 0.902156412601471
+    },
+    {
+     "epoch": 17,
+     "train_mse": 0.04301178827881813,
+     "val_cos": 0.48469316959381104,
+     "train_cos": 0.9101964831352234
+    },
+    {
+     "epoch": 18,
+     "train_mse": 0.04198551923036575,
+     "val_cos": 0.4889388084411621,
+     "train_cos": 0.9177824258804321
+    },
+    {
+     "epoch": 19,
+     "train_mse": 0.04021473973989487,
+     "val_cos": 0.49223843216896057,
+     "train_cos": 0.9241598844528198
+    },
+    {
+     "epoch": 20,
+     "train_mse": 0.03836863860487938,
+     "val_cos": 0.49508482217788696,
+     "train_cos": 0.9294840693473816
+    },
+    {
+     "epoch": 21,
+     "train_mse": 0.0370137095451355,
+     "val_cos": 0.4962932765483856,
+     "train_cos": 0.9345083236694336
+    },
+    {
+     "epoch": 22,
+     "train_mse": 0.0361936092376709,
+     "val_cos": 0.4974205195903778,
+     "train_cos": 0.9393566846847534
+    },
+    {
+     "epoch": 23,
+     "train_mse": 0.03417722135782242,
+     "val_cos": 0.498199999332428,
+     "train_cos": 0.9433529376983643
+    },
+    {
+     "epoch": 24,
+     "train_mse": 0.03437195345759392,
+     "val_cos": 0.49936628341674805,
+     "train_cos": 0.9473596811294556
+    },
+    {
+     "epoch": 25,
+     "train_mse": 0.03225129470229149,
+     "val_cos": 0.4998038709163666,
+     "train_cos": 0.9507142305374146
+    },
+    {
+     "epoch": 26,
+     "train_mse": 0.031790267676115036,
+     "val_cos": 0.5000308156013489,
+     "train_cos": 0.9537205100059509
+    },
+    {
+     "epoch": 27,
+     "train_mse": 0.030908694490790367,
+     "val_cos": 0.5009608864784241,
+     "train_cos": 0.9565854668617249
+    },
+    {
+     "epoch": 28,
+     "train_mse": 0.030944276601076126,
+     "val_cos": 0.5025581121444702,
+     "train_cos": 0.9595106244087219
+    },
+    {
+     "epoch": 29,
+     "train_mse": 0.030212415382266045,
+     "val_cos": 0.5039073824882507,
+     "train_cos": 0.9620640873908997
+    },
+    {
+     "epoch": 30,
+     "train_mse": 0.028814123943448067,
+     "val_cos": 0.5051392912864685,
+     "train_cos": 0.9642084240913391
+    }
+   ]
+  },
+  "off_ctrl": {
+   "kind": "control",
+   "axis": "ch",
+   "params": 1574145,
+   "mac": 1572864,
+   "train": null,
+   "val": null,
+   "real_heldout": {
+    "finite_frac": 1.0,
+    "cosine": 0.007620692253112793,
+    "rel_l2": 1.3420333862304688,
+    "mse": 0.14860990643501282
+   },
+   "train_wall_s": 0.0,
+   "microbench_ms": 0.5674460000591353,
+   "microbench_speedup_vs_baseline": 3.9845262802876547,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 79.89128178894114,
+     "ce_loss": 4.380666732788086,
+     "decode_ms_median": 131.8483123779297,
+     "decode_ms_mean": 132.32290649414062,
+     "tok_per_s": 7.557270526885986,
+     "generated": " Instructions\n\nYou are given a list of numbers, and you need to find the sum of all the numbers in the list",
+     "ppl_rel_vs_baseline": -0.04907687514297718,
+     "cosine": 0.691842257976532,
+     "top5_overlap": 0.125,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 128.2899932861328,
+     "decode_speedup": 0.9730120239871003
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 102.92129177356331,
+     "ce_loss": 4.633964538574219,
+     "decode_ms_median": 130.36318969726562,
+     "decode_ms_mean": 130.63214111328125,
+     "tok_per_s": 7.655083656311035,
+     "generated": "Question\nThe following is a list of numbers: 1, 2, 3, 4, 5",
+     "ppl_rel_vs_baseline": -0.042712106842511824,
+     "cosine": 0.9890313148498535,
+     "top5_overlap": 0.8833333333333333,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 128.8643035888672,
+     "decode_speedup": 0.9885022289506784
+    }
+   },
+   "history": []
+  }
+ }
+}

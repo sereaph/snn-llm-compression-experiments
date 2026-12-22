@@ -1,0 +1,137 @@
+{
+ "EN": {
+  "n_tokens": 31,
+  "latency_ms_mean": 258.54110000364017,
+  "latency_ms_std": 34.15514829126281,
+  "ppl_min": 36.952091158413694,
+  "ppl_max": 36.952091158413694,
+  "ppl_range": 0.0,
+  "loss_range": 0.0,
+  "top1_baseline": 1096,
+  "top1_baseline_text": " This",
+  "top5_baseline": [
+   1096,
+   576,
+   1205,
+   758,
+   2014
+  ],
+  "top5_baseline_text": [
+   " This",
+   " The",
+   " We",
+   " In",
+   " To"
+  ],
+  "top1_agree": 9,
+  "top5_agree": 9.0,
+  "max_abs_logits_diff": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mean_abs_logits_diff": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cosine": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "top1_agree_rate": 1.0,
+  "top5_overlap_rate": 1.0,
+  "max_abs_logits_diff_max": 0.0,
+  "max_abs_logits_diff_mean": 0.0,
+  "mean_abs_logits_diff_mean": 0.0,
+  "cosine_mean": 1.0,
+  "cosine_min": 1.0
+ },
+ "ZH": {
+  "n_tokens": 30,
+  "latency_ms_mean": 246.65988000342622,
+  "latency_ms_std": 26.147918912944142,
+  "ppl_min": 137.40871483655675,
+  "ppl_max": 137.40871483655675,
+  "ppl_range": 0.0,
+  "loss_range": 0.0,
+  "top1_baseline": 18493,
+  "top1_baseline_text": "在",
+  "top5_baseline": [
+   18493,
+   43288,
+   99487,
+   100137,
+   75882
+  ],
+  "top5_baseline_text": [
+   "在",
+   "这",
+   "这个",
+   "这种",
+   "该"
+  ],
+  "top1_agree": 9,
+  "top5_agree": 9.0,
+  "max_abs_logits_diff": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mean_abs_logits_diff": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cosine": [
+   1.0000015497207642,
+   1.0000015497207642,
+   1.0000015497207642,
+   1.0000015497207642,
+   1.0000015497207642,
+   1.0000015497207642,
+   1.0000015497207642,
+   1.0000015497207642,
+   1.0000015497207642
+  ],
+  "top1_agree_rate": 1.0,
+  "top5_overlap_rate": 1.0,
+  "max_abs_logits_diff_max": 0.0,
+  "max_abs_logits_diff_mean": 0.0,
+  "mean_abs_logits_diff_mean": 0.0,
+  "cosine_mean": 1.0000015497207642,
+  "cosine_min": 1.0000015497207642
+ },
+ "cross_context_cosine": 0.6402130722999573
+}

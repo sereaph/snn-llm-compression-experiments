@@ -1,0 +1,559 @@
+{
+ "baseline_ppl": {
+  "EN": 36.95208234834968,
+  "ZH": 137.40871483655675
+ },
+ "points": [
+  {
+   "label": "baseline",
+   "arm": "baseline",
+   "target_frac": null,
+   "bandwidth_b": null,
+   "zeroed": 0,
+   "params": 0,
+   "zeroed_fraction": 0.0,
+   "metrics": {
+    "EN": {
+     "ppl": 36.95208234834968,
+     "top1_same": true,
+     "top5_overlap": 1.0,
+     "cosine": 0.9999998807907104,
+     "max_abs_diff": 0.0,
+     "mean_abs_diff": 0.0,
+     "latency_ms": 272.44230001815595
+    },
+    "ZH": {
+     "ppl": 137.40871483655675,
+     "top1_same": true,
+     "top5_overlap": 1.0,
+     "cosine": 1.0000014305114746,
+     "max_abs_diff": 0.0,
+     "mean_abs_diff": 0.0,
+     "latency_ms": 265.69140001083724
+    }
+   }
+  },
+  {
+   "label": "main_exact",
+   "arm": "main_exact",
+   "target_frac": null,
+   "bandwidth_b": null,
+   "zeroed": 201728,
+   "params": 595984384,
+   "zeroed_fraction": 0.00033847866725313395,
+   "metrics": {
+    "EN": {
+     "ppl": 39.495483482957226,
+     "top1_same": true,
+     "top5_overlap": 1.0,
+     "cosine": 0.998253583908081,
+     "max_abs_diff": 1.172626256942749,
+     "mean_abs_diff": 0.12336358428001404,
+     "latency_ms": 291.0161000036169
+    },
+    "ZH": {
+     "ppl": 138.7676247529363,
+     "top1_same": false,
+     "top5_overlap": 1.0,
+     "cosine": 0.9992522597312927,
+     "max_abs_diff": 0.66314697265625,
+     "mean_abs_diff": 0.08934804797172546,
+     "latency_ms": 283.4421999868937
+    }
+   }
+  },
+  {
+   "label": "double_exact",
+   "arm": "double_exact",
+   "target_frac": null,
+   "bandwidth_b": null,
+   "zeroed": 403456,
+   "params": 595984384,
+   "zeroed_fraction": 0.0006769573345062679,
+   "metrics": {
+    "EN": {
+     "ppl": 40.98031585333814,
+     "top1_same": true,
+     "top5_overlap": 1.0,
+     "cosine": 0.9969549775123596,
+     "max_abs_diff": 2.111402988433838,
+     "mean_abs_diff": 0.1676313877105713,
+     "latency_ms": 325.32619999255985
+    },
+    "ZH": {
+     "ppl": 140.9407320980155,
+     "top1_same": false,
+     "top5_overlap": 1.0,
+     "cosine": 0.9987643361091614,
+     "max_abs_diff": 3.228853940963745,
+     "mean_abs_diff": 0.11506664752960205,
+     "latency_ms": 309.94859998463653
+    }
+   }
+  },
+  {
+   "label": "main_band_0.5",
+   "arm": "main_band",
+   "target_frac": 0.005,
+   "bandwidth_b": 0.0029325515497475863,
+   "zeroed": 3545132,
+   "params": 595984384,
+   "zeroed_fraction": 0.005948363908810067,
+   "metrics": {
+    "EN": {
+     "ppl": 45.647467266332534,
+     "top1_same": false,
+     "top5_overlap": 0.4,
+     "cosine": 0.9079706072807312,
+     "max_abs_diff": 6.807722568511963,
+     "mean_abs_diff": 1.005911111831665,
+     "latency_ms": 268.2036999904085
+    },
+    "ZH": {
+     "ppl": 168.6059659607549,
+     "top1_same": false,
+     "top5_overlap": 1.0,
+     "cosine": 0.9797230958938599,
+     "max_abs_diff": 5.209731101989746,
+     "mean_abs_diff": 0.621643602848053,
+     "latency_ms": 262.5975999981165
+    }
+   }
+  },
+  {
+   "label": "main_band_1.2",
+   "arm": "main_band",
+   "target_frac": 0.012,
+   "bandwidth_b": 0.005865102866664529,
+   "zeroed": 7022404,
+   "params": 595984384,
+   "zeroed_fraction": 0.011782865773879068,
+   "metrics": {
+    "EN": {
+     "ppl": 63.41035706257432,
+     "top1_same": false,
+     "top5_overlap": 0.2,
+     "cosine": 0.8947515487670898,
+     "max_abs_diff": 7.407174110412598,
+     "mean_abs_diff": 1.144588589668274,
+     "latency_ms": 247.78130001504906
+    },
+    "ZH": {
+     "ppl": 282.8736857120486,
+     "top1_same": false,
+     "top5_overlap": 0.6,
+     "cosine": 0.956195592880249,
+     "max_abs_diff": 7.4394636154174805,
+     "mean_abs_diff": 0.8884046077728271,
+     "latency_ms": 243.38140001054853
+    }
+   }
+  },
+  {
+   "label": "main_band_2",
+   "arm": "main_band",
+   "target_frac": 0.02,
+   "bandwidth_b": 0.009775171289220452,
+   "zeroed": 11642848,
+   "params": 595984384,
+   "zeroed_fraction": 0.01953549172187706,
+   "metrics": {
+    "EN": {
+     "ppl": 118.45603213142898,
+     "top1_same": false,
+     "top5_overlap": 0.2,
+     "cosine": 0.869538426399231,
+     "max_abs_diff": 9.641071319580078,
+     "mean_abs_diff": 1.7030680179595947,
+     "latency_ms": 276.3476000109222
+    },
+    "ZH": {
+     "ppl": 1987.986745377497,
+     "top1_same": false,
+     "top5_overlap": 0.4,
+     "cosine": 0.9005388021469116,
+     "max_abs_diff": 9.116650581359863,
+     "mean_abs_diff": 1.3121811151504517,
+     "latency_ms": 278.04679999826476
+    }
+   }
+  },
+  {
+   "label": "main_band_5",
+   "arm": "main_band",
+   "target_frac": 0.05,
+   "bandwidth_b": 0.025415444979444146,
+   "zeroed": 29942704,
+   "params": 595984384,
+   "zeroed_fraction": 0.05024075261676655,
+   "metrics": {
+    "EN": {
+     "ppl": 78607.06004783194,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.6599569916725159,
+     "max_abs_diff": 18.984638214111328,
+     "mean_abs_diff": 2.1149370670318604,
+     "latency_ms": 240.745799994329
+    },
+    "ZH": {
+     "ppl": 42162.129296401006,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.6254163980484009,
+     "max_abs_diff": 14.7569580078125,
+     "mean_abs_diff": 2.0763635635375977,
+     "latency_ms": 232.0148999860976
+    }
+   }
+  },
+  {
+   "label": "main_band_10",
+   "arm": "main_band",
+   "target_frac": 0.1,
+   "bandwidth_b": 0.05180840683169663,
+   "zeroed": 60163656,
+   "params": 595984384,
+   "zeroed_fraction": 0.10094837652659033,
+   "metrics": {
+    "EN": {
+     "ppl": 1656521.5069540362,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.5071614384651184,
+     "max_abs_diff": 19.4895076751709,
+     "mean_abs_diff": 3.367161750793457,
+     "latency_ms": 253.13029999961145
+    },
+    "ZH": {
+     "ppl": 2152956.6431032354,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.7041143178939819,
+     "max_abs_diff": 16.898887634277344,
+     "mean_abs_diff": 4.008125305175781,
+     "latency_ms": 248.17330000223592
+    }
+   }
+  },
+  {
+   "label": "main_band_25",
+   "arm": "main_band",
+   "target_frac": 0.25,
+   "bandwidth_b": 0.13391984370537102,
+   "zeroed": 148883522,
+   "params": 595984384,
+   "zeroed_fraction": 0.2498111125005584,
+   "metrics": {
+    "EN": {
+     "ppl": 10985760.799202029,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.3427388370037079,
+     "max_abs_diff": 18.15318489074707,
+     "mean_abs_diff": 3.050248861312866,
+     "latency_ms": 243.21279997820966
+    },
+    "ZH": {
+     "ppl": 5817508.510225351,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.6035978198051453,
+     "max_abs_diff": 26.064985275268555,
+     "mean_abs_diff": 4.828618049621582,
+     "latency_ms": 235.37599999690428
+    }
+   }
+  },
+  {
+   "label": "x_band_0.3",
+   "arm": "x_band",
+   "target_frac": 0.003,
+   "bandwidth_b": 0.0009775173384696245,
+   "zeroed": 2441116,
+   "params": 595984384,
+   "zeroed_fraction": 0.0040959395338787934,
+   "metrics": {
+    "EN": {
+     "ppl": 41.70558973266431,
+     "top1_same": false,
+     "top5_overlap": 0.8,
+     "cosine": 0.9707755446434021,
+     "max_abs_diff": 5.106362342834473,
+     "mean_abs_diff": 0.512859046459198,
+     "latency_ms": 249.75859999540262
+    },
+    "ZH": {
+     "ppl": 144.24644854004214,
+     "top1_same": true,
+     "top5_overlap": 1.0,
+     "cosine": 0.988817572593689,
+     "max_abs_diff": 4.593262672424316,
+     "mean_abs_diff": 0.40578433871269226,
+     "latency_ms": 248.99510000250302
+    }
+   }
+  },
+  {
+   "label": "x_band_0.5",
+   "arm": "x_band",
+   "target_frac": 0.005,
+   "bandwidth_b": 0.0009775173384696245,
+   "zeroed": 2441116,
+   "params": 595984384,
+   "zeroed_fraction": 0.0040959395338787934,
+   "metrics": {
+    "EN": {
+     "ppl": 41.70558973266431,
+     "top1_same": false,
+     "top5_overlap": 0.8,
+     "cosine": 0.9707755446434021,
+     "max_abs_diff": 5.106362342834473,
+     "mean_abs_diff": 0.512859046459198,
+     "latency_ms": 239.0742000134196
+    },
+    "ZH": {
+     "ppl": 144.24644854004214,
+     "top1_same": true,
+     "top5_overlap": 1.0,
+     "cosine": 0.988817572593689,
+     "max_abs_diff": 4.593262672424316,
+     "mean_abs_diff": 0.40578433871269226,
+     "latency_ms": 227.14020000421442
+    }
+   }
+  },
+  {
+   "label": "x_band_0.8",
+   "arm": "x_band",
+   "target_frac": 0.008,
+   "bandwidth_b": 0.0019550344441086054,
+   "zeroed": 4762428,
+   "params": 595984384,
+   "zeroed_fraction": 0.0079908603779793,
+   "metrics": {
+    "EN": {
+     "ppl": 49.20349327477341,
+     "top1_same": false,
+     "top5_overlap": 0.6,
+     "cosine": 0.9691566228866577,
+     "max_abs_diff": 6.553119659423828,
+     "mean_abs_diff": 0.6643349528312683,
+     "latency_ms": 392.1989000227768
+    },
+    "ZH": {
+     "ppl": 179.85750489728596,
+     "top1_same": false,
+     "top5_overlap": 0.8,
+     "cosine": 0.9760763645172119,
+     "max_abs_diff": 5.606452465057373,
+     "mean_abs_diff": 0.6887401342391968,
+     "latency_ms": 272.50210000784136
+    }
+   }
+  },
+  {
+   "label": "x_band_1",
+   "arm": "x_band",
+   "target_frac": 0.01,
+   "bandwidth_b": 0.0029325515497475863,
+   "zeroed": 7079192,
+   "params": 595984384,
+   "zeroed_fraction": 0.011878150149652243,
+   "metrics": {
+    "EN": {
+     "ppl": 54.665073457399075,
+     "top1_same": false,
+     "top5_overlap": 0.4,
+     "cosine": 0.8543528318405151,
+     "max_abs_diff": 8.130195617675781,
+     "mean_abs_diff": 1.2825126647949219,
+     "latency_ms": 261.58930000383407
+    },
+    "ZH": {
+     "ppl": 223.87022518987607,
+     "top1_same": false,
+     "top5_overlap": 0.8,
+     "cosine": 0.9685429334640503,
+     "max_abs_diff": 5.986729621887207,
+     "mean_abs_diff": 0.6623121500015259,
+     "latency_ms": 246.16129999049008
+    }
+   }
+  },
+  {
+   "label": "x_band_2",
+   "arm": "x_band",
+   "target_frac": 0.02,
+   "bandwidth_b": 0.004887585761025548,
+   "zeroed": 11699076,
+   "params": 595984384,
+   "zeroed_fraction": 0.019629836475715444,
+   "metrics": {
+    "EN": {
+     "ppl": 74.13184971124072,
+     "top1_same": false,
+     "top5_overlap": 0.2,
+     "cosine": 0.7786543369293213,
+     "max_abs_diff": 11.260018348693848,
+     "mean_abs_diff": 1.6717420816421509,
+     "latency_ms": 236.7519999970682
+    },
+    "ZH": {
+     "ppl": 301.8218551871406,
+     "top1_same": false,
+     "top5_overlap": 0.6,
+     "cosine": 0.951087474822998,
+     "max_abs_diff": 6.40576696395874,
+     "mean_abs_diff": 0.8698455691337585,
+     "latency_ms": 244.63920001289807
+    }
+   }
+  },
+  {
+   "label": "x_band_5",
+   "arm": "x_band",
+   "target_frac": 0.05,
+   "bandwidth_b": 0.012707722606137395,
+   "zeroed": 29996692,
+   "params": 595984384,
+   "zeroed_fraction": 0.05033133888286576,
+   "metrics": {
+    "EN": {
+     "ppl": 2755.773586864806,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.5823783874511719,
+     "max_abs_diff": 14.471031188964844,
+     "mean_abs_diff": 2.274728298187256,
+     "latency_ms": 238.7176000047475
+    },
+    "ZH": {
+     "ppl": 1980.1041289350674,
+     "top1_same": false,
+     "top5_overlap": 0.2,
+     "cosine": 0.812193751335144,
+     "max_abs_diff": 9.907634735107422,
+     "mean_abs_diff": 1.5124274492263794,
+     "latency_ms": 230.54590000538155
+    }
+   }
+  },
+  {
+   "label": "x_band_10",
+   "arm": "x_band",
+   "target_frac": 0.1,
+   "bandwidth_b": 0.025415444979444146,
+   "zeroed": 59109492,
+   "params": 595984384,
+   "zeroed_fraction": 0.09917959863861131,
+   "metrics": {
+    "EN": {
+     "ppl": 920218.6298088703,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": -0.3065450191497803,
+     "max_abs_diff": 21.870895385742188,
+     "mean_abs_diff": 4.970781326293945,
+     "latency_ms": 257.2887999995146
+    },
+    "ZH": {
+     "ppl": 2890408.2188396943,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": -0.13129837810993195,
+     "max_abs_diff": 22.274227142333984,
+     "mean_abs_diff": 4.547739505767822,
+     "latency_ms": 234.25390000920743
+    }
+   }
+  },
+  {
+   "label": "x_band_15",
+   "arm": "x_band",
+   "target_frac": 0.15,
+   "bandwidth_b": 0.03910068445838988,
+   "zeroed": 89602132,
+   "params": 595984384,
+   "zeroed_fraction": 0.15034308684168476,
+   "metrics": {
+    "EN": {
+     "ppl": 12471859.733137252,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.40608102083206177,
+     "max_abs_diff": 18.998626708984375,
+     "mean_abs_diff": 3.436345100402832,
+     "latency_ms": 255.9707000036724
+    },
+    "ZH": {
+     "ppl": 7639091.306185075,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.6354105472564697,
+     "max_abs_diff": 21.813678741455078,
+     "mean_abs_diff": 4.905246257781982,
+     "latency_ms": 263.2704999996349
+    }
+   }
+  },
+  {
+   "label": "x_band_20",
+   "arm": "x_band",
+   "target_frac": 0.2,
+   "bandwidth_b": 0.05278592393733561,
+   "zeroed": 119203340,
+   "params": 595984384,
+   "zeroed_fraction": 0.20001084457944454,
+   "metrics": {
+    "EN": {
+     "ppl": 57344297.83401034,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.44382762908935547,
+     "max_abs_diff": 19.58009147644043,
+     "mean_abs_diff": 3.681272506713867,
+     "latency_ms": 245.99170000874437
+    },
+    "ZH": {
+     "ppl": 640651.6658352937,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.4366246163845062,
+     "max_abs_diff": 21.73204803466797,
+     "mean_abs_diff": 3.0670554637908936,
+     "latency_ms": 233.3197999978438
+    }
+   }
+  },
+  {
+   "label": "x_band_25",
+   "arm": "x_band",
+   "target_frac": 0.25,
+   "bandwidth_b": 0.06744868052192032,
+   "zeroed": 149929692,
+   "params": 595984384,
+   "zeroed_fraction": 0.25156647728541826,
+   "metrics": {
+    "EN": {
+     "ppl": 2078667.0319893304,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.3868483603000641,
+     "max_abs_diff": 22.126426696777344,
+     "mean_abs_diff": 3.6111161708831787,
+     "latency_ms": 237.37550000078045
+    },
+    "ZH": {
+     "ppl": 503668.20363989024,
+     "top1_same": false,
+     "top5_overlap": 0.0,
+     "cosine": 0.47143471240997314,
+     "max_abs_diff": 18.258541107177734,
+     "mean_abs_diff": 3.1839141845703125,
+     "latency_ms": 236.70249999850057
+    }
+   }
+  }
+ ]
+}

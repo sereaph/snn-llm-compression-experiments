@@ -1,0 +1,250 @@
+{
+ "layers": 28,
+ "d": 1024,
+ "intermediate": 3072,
+ "hidden_sub": 512,
+ "N": 2048,
+ "epochs": 20,
+ "n_gen": 24,
+ "warmup": 2,
+ "arms": {
+  "last4": [
+   24,
+   25,
+   26,
+   27
+  ],
+  "last8": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "last14": [
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "first8": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "per_layer_real_cos": {
+  "0": 0.3481,
+  "1": 0.5232,
+  "2": 0.4466,
+  "3": 0.4147,
+  "4": 0.4022,
+  "5": 0.387,
+  "6": 0.4275,
+  "7": 0.3998,
+  "14": 0.508,
+  "15": 0.4859,
+  "16": 0.6531,
+  "17": 0.5053,
+  "18": 0.4662,
+  "19": 0.5567,
+  "20": 0.5969,
+  "21": 0.6526,
+  "22": 0.6862,
+  "23": 0.6435,
+  "24": 0.673,
+  "25": 0.6333,
+  "26": 0.6658,
+  "27": 0.8584
+ },
+ "mac": {
+  "baseline": {
+   "ffn_mac": 264241152,
+   "mac_ratio_vs_baseline": 1.0
+  },
+  "last4": {
+   "ffn_mac": 232783872,
+   "mac_ratio_vs_baseline": 0.8809523809523809
+  },
+  "last8": {
+   "ffn_mac": 201326592,
+   "mac_ratio_vs_baseline": 0.7619047619047619
+  },
+  "last14": {
+   "ffn_mac": 154140672,
+   "mac_ratio_vs_baseline": 0.5833333333333334
+  },
+  "first8": {
+   "ffn_mac": 201326592,
+   "mac_ratio_vs_baseline": 0.7619047619047619
+  }
+ },
+ "results": {
+  "baseline": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 84.01444838241082,
+    "ce_loss": 4.430988788604736,
+    "decode_ms_median": 136.9224090576172,
+    "decode_ms_mean": 136.5063018798828,
+    "tok_per_s": 7.325668811798096,
+    "generated": " Instructions: \n- You are given a list of numbers, and you need to find the sum of all the numbers in"
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 107.51341629746405,
+    "ce_loss": 4.677615642547607,
+    "decode_ms_median": 137.14849853515625,
+    "decode_ms_mean": 137.21998596191406,
+    "tok_per_s": 7.28756856918335,
+    "generated": "Question\nThe following is a list of numbers: 1, 2, 3, 4, 5"
+   }
+  },
+  "last4": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 314.02635315678026,
+    "ce_loss": 5.749476909637451,
+    "decode_ms_median": 136.84860229492188,
+    "decode_ms_mean": 141.0782470703125,
+    "tok_per_s": 7.0882649421691895,
+    "generated": "duce\n# output\n# 1\n# 2\n# 3\n# 4\n# 5",
+    "ppl_rel": 2.737766053374749,
+    "cosine": 0.4200630187988281,
+    "top5_overlap": 0.03333333333333333,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 136.9224090576172,
+    "decode_speedup": 1.0005393315054563
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 394.6264438702987,
+    "ce_loss": 5.977939605712891,
+    "decode_ms_median": 133.28390502929688,
+    "decode_ms_mean": 133.04815673828125,
+    "tok_per_s": 7.516075134277344,
+    "generated": "duce\n分布的定义\n分布的分类\n分布的统计学概念\n分布的应用\n分布的数学模型",
+    "ppl_rel": 2.670485577153099,
+    "cosine": 0.3157917559146881,
+    "top5_overlap": 0.016666666666666666,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 137.14849853515625,
+    "decode_speedup": 1.0289952001707177
+   }
+  },
+  "last8": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 671.4076817549019,
+    "ce_loss": 6.509376525878906,
+    "decode_ms_median": 125.7306900024414,
+    "decode_ms_mean": 125.50051879882812,
+    "tok_per_s": 7.968094825744629,
+    "generated": "duce\n\n# F\n\n# F\n\n# F\n\n# F\n\n# F\n\n# F\n\n# F",
+    "ppl_rel": 6.991574005209646,
+    "cosine": 0.39308276772499084,
+    "top5_overlap": 0.025000000000000005,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 136.9224090576172,
+    "decode_speedup": 1.0890134226970238
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 336.1427353098281,
+    "ce_loss": 5.817535877227783,
+    "decode_ms_median": 131.78158569335938,
+    "decode_ms_mean": 132.48663330078125,
+    "tok_per_s": 7.547931671142578,
+    "generated": "duce\n分布的统计方法\n分布的统计方法\n分布的统计方法\n分布的统计方法\n分布的",
+    "ppl_rel": 2.1265189674542673,
+    "cosine": 0.31474101543426514,
+    "top5_overlap": 0.016666666666666666,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 137.14849853515625,
+    "decode_speedup": 1.0407258177503271
+   }
+  },
+  "last14": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 1775.4803861709547,
+    "ce_loss": 7.481826305389404,
+    "decode_ms_median": 117.42389678955078,
+    "decode_ms_mean": 117.78400421142578,
+    "tok_per_s": 8.490117073059082,
+    "generated": "fection\n\n\nr\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "ppl_rel": 20.13303628549048,
+    "cosine": 0.2083340734243393,
+    "top5_overlap": 0.008333333333333333,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 136.9224090576172,
+    "decode_speedup": 1.1660523351819263
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 812.8082631686146,
+    "ce_loss": 6.70049524307251,
+    "decode_ms_median": 120.3302001953125,
+    "decode_ms_mean": 120.69154357910156,
+    "tok_per_s": 8.285584449768066,
+    "generated": "duce\n\n\n\n\n\n显示的数据的的的的的的的的的的的的的的的的",
+    "ppl_rel": 6.560063582388337,
+    "cosine": 0.2871631681919098,
+    "top5_overlap": 0.024999999999999998,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 137.14849853515625,
+    "decode_speedup": 1.139767891290344
+   }
+  },
+  "first8": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 13642174.318969076,
+    "ce_loss": 16.42867660522461,
+    "decode_ms_median": 135.55650329589844,
+    "decode_ms_mean": 137.2838134765625,
+    "tok_per_s": 7.2841796875,
+    "generated": "uttutt\ntbtbtbBTBTBTBTBTBTBTBTBTBTBTBTBTustustustustust",
+    "ppl_rel": 162377.90721931096,
+    "cosine": 0.16669727861881256,
+    "top5_overlap": 0.008333333333333333,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 136.9224090576172,
+    "decode_speedup": 1.0100762835312829
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 4561997.0109095005,
+    "ce_loss": 15.333271026611328,
+    "decode_ms_median": 133.8599090576172,
+    "decode_ms_mean": 137.37158203125,
+    "tok_per_s": 7.2795257568359375,
+    "generated": "分解分解atoratoratoratoratoratoratoratoratoratoratoratoratoratoratoratoratoratoratoratoratorator",
+    "ppl_rel": 42430.88588006114,
+    "cosine": 0.2677147686481476,
+    "top5_overlap": 0.0,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 137.14849853515625,
+    "decode_speedup": 1.0245673966215199
+   }
+  }
+ }
+}

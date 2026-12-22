@@ -1,0 +1,629 @@
+{
+ "vocab": 151936,
+ "hidden": 1024,
+ "embed_params_original": 155582464,
+ "embed_fp32_mb": 622.33,
+ "embed_bf16_mb": 311.16,
+ "epochs": 30,
+ "batch_size": 256,
+ "lr": 0.001,
+ "n_gen": 24,
+ "warmup": 1,
+ "train_tokens": 54,
+ "val_tokens": 14,
+ "baseline": {
+  "EN": {
+   "prompt_tokens": 34,
+   "ppl": 84.01444838241082,
+   "ce_loss": 4.430988788604736,
+   "decode_ms_median": 197.95919799804688,
+   "decode_ms_mean": 202.35377502441406,
+   "tok_per_s": 4.941840171813965,
+   "generated": " Instructions: \n- You are given a list of numbers, and you need to find the sum of all the numbers in"
+  },
+  "ZH": {
+   "prompt_tokens": 40,
+   "ppl": 107.51341629746405,
+   "ce_loss": 4.677615642547607,
+   "decode_ms_median": 165.65541076660156,
+   "decode_ms_mean": 166.38320922851562,
+   "tok_per_s": 6.0102219581604,
+   "generated": "Question\nThe following is a list of numbers: 1, 2, 3, 4, 5"
+  }
+ },
+ "routes": {
+  "svd_r64": {
+   "kind": "svd_prune",
+   "rank": 64,
+   "retained_energy": 0.22595028579235077,
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.32874172925949097,
+    "rel_l2": 0.9359819293022156,
+    "mse": 0.0006816734676249325
+   },
+   "params": 9789440,
+   "size_rel_vs_original": 0.0629212299915754,
+   "fp32_mb": 39.16,
+   "bf16_mb": 19.58,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 7590.069762415627,
+     "ce_loss": 8.934596061706543,
+     "decode_ms_median": 150.1273956298828,
+     "decode_ms_mean": 153.82325744628906,
+     "tok_per_s": 6.500967502593994,
+     "generated": " Navigation\nThe \n性\nNavigation\n \n\n性\n的\n\n\n\n\n\nThe\n``\n\n\n\n\n\n\n\n\n\n \n\n",
+     "ppl_rel_vs_baseline": 89.34243405214902,
+     "cosine": 0.2618488371372223,
+     "top5_overlap": 0.049999999999999996,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 197.95919799804688,
+     "decode_speedup": 1.3186080872680053
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 2862.6148692758497,
+     "ce_loss": 7.959490776062012,
+     "decode_ms_median": 158.65618896484375,
+     "decode_ms_mean": 159.8077850341797,
+     "tok_per_s": 6.257517337799072,
+     "generated": "*的，的，的\n\n\n \n\n\n\n\n\n通\n\n通\n\n通\n\n\n\n改\n\n改在\n\n",
+     "ppl_rel_vs_baseline": 25.625652573030283,
+     "cosine": 0.3337259292602539,
+     "top5_overlap": 0.041666666666666664,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 165.65541076660156,
+     "decode_speedup": 1.0441156556666613
+    }
+   },
+   "history": []
+  },
+  "svd_r128": {
+   "kind": "svd_prune",
+   "rank": 128,
+   "retained_energy": 0.3078540563583374,
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.3924929201602936,
+    "rel_l2": 0.9112388491630554,
+    "mse": 0.0006458240677602589
+   },
+   "params": 19578880,
+   "size_rel_vs_original": 0.1258424599831508,
+   "fp32_mb": 78.32,
+   "bf16_mb": 39.16,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 2696.6897288017326,
+     "ce_loss": 7.8997802734375,
+     "decode_ms_median": 149.46820068359375,
+     "decode_ms_mean": 149.28897094726562,
+     "tok_per_s": 6.698418617248535,
+     "generated": " Navigation\n   \n在\n导航\n的\n导航\n导航\n导航\n导航\n导航\n\n\n导航\n",
+     "ppl_rel_vs_baseline": 31.09792816263148,
+     "cosine": 0.16839878261089325,
+     "top5_overlap": 0.049999999999999996,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 197.95919799804688,
+     "decode_speedup": 1.3244235034119582
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 1307.1947079212632,
+     "ce_loss": 7.175638675689697,
+     "decode_ms_median": 150.65309143066406,
+     "decode_ms_mean": 150.7379608154297,
+     "tok_per_s": 6.634029388427734,
+     "generated": "*的现象，，现象现象现象现象现象现象现象现象现象现象现象现象现象现象现象现象现象现象现象",
+     "ppl_rel_vs_baseline": 11.158433365232915,
+     "cosine": 0.2997637689113617,
+     "top5_overlap": 0.008333333333333333,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 165.65541076660156,
+     "decode_speedup": 1.0995818883865527
+    }
+   },
+   "history": []
+  },
+  "svd_r256": {
+   "kind": "svd_prune",
+   "rank": 256,
+   "retained_energy": 0.4437578320503235,
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.5033133029937744,
+    "rel_l2": 0.8537577986717224,
+    "mse": 0.0005660323076881468
+   },
+   "params": 39157760,
+   "size_rel_vs_original": 0.2516849199663016,
+   "fp32_mb": 156.63,
+   "bf16_mb": 78.32,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 749.153699013421,
+     "ce_loss": 6.61894416809082,
+     "decode_ms_median": 159.9556121826172,
+     "decode_ms_mean": 162.13796997070312,
+     "tok_per_s": 6.167586803436279,
+     "generated": " Instructions: \n\n\n theThe Instructions:\n\n文 instructions for中文\n\n Instructions: \n 的 instructions\n\n\nInstructions",
+     "ppl_rel_vs_baseline": 7.916962658654593,
+     "cosine": 0.35595905780792236,
+     "top5_overlap": 0.09999999999999999,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 197.95919799804688,
+     "decode_speedup": 1.2375883240160526
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 520.2887993811779,
+     "ce_loss": 6.2543840408325195,
+     "decode_ms_median": 150.28919982910156,
+     "decode_ms_mean": 154.1313934326172,
+     "tok_per_s": 6.48797082901001,
+     "generated": "Question\nThe\nThe\nThe\nThe \n\nQuestion\nQuestion\nQuestion\nQuestion\nQuestion\nQuestion\nQuestion",
+     "ppl_rel_vs_baseline": 3.8392918511831358,
+     "cosine": 0.3247166872024536,
+     "top5_overlap": 0.08333333333333333,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 165.65541076660156,
+     "decode_speedup": 1.102244279395814
+    }
+   },
+   "history": []
+  },
+  "fresh_h128": {
+   "kind": "fresh_bottleneck",
+   "h": 128,
+   "trained": true,
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": -0.00988807063549757,
+    "rel_l2": 18.070711135864258,
+    "mse": 0.248870849609375
+   },
+   "params": 19578880,
+   "train_wall_s": 3.82,
+   "size_rel_vs_original": 0.1258424599831508,
+   "fp32_mb": 78.32,
+   "bf16_mb": 39.16,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 681416.2518799098,
+     "ce_loss": 13.431928634643555,
+     "decode_ms_median": 161.58709716796875,
+     "decode_ms_mean": 166.53567504882812,
+     "tok_per_s": 6.004719257354736,
+     "generated": "iiiiammed** 有+小R\n 整(int的 (可以\n people\n x function and2",
+     "ppl_rel_vs_baseline": 8109.703158798224,
+     "cosine": 0.1647149920463562,
+     "top5_overlap": 0.016666666666666666,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 197.95919799804688,
+     "decode_speedup": 1.2250928537460486
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 54746706.40933906,
+     "ce_loss": 17.818227767944336,
+     "decode_ms_median": 167.419189453125,
+     "decode_ms_mean": 167.8032684326172,
+     "tok_per_s": 5.959359169006348,
+     "generated": "ium藤泛包装阴瓷器阴[^atorialatorial整olatorial整انا整انا甜\n\n\n\n\n\n\n携携怀孕羔acas",
+     "ppl_rel_vs_baseline": 509207.1369442112,
+     "cosine": 0.12436413019895554,
+     "top5_overlap": 0.0,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 165.65541076660156,
+     "decode_speedup": 0.9894648953188412
+    }
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_mse": 0.32881247997283936,
+     "val_cos": -0.01100828405469656
+    },
+    {
+     "epoch": 2,
+     "train_mse": 0.3100382089614868,
+     "val_cos": -0.011020583100616932
+    },
+    {
+     "epoch": 3,
+     "train_mse": 0.29205337166786194,
+     "val_cos": -0.011014943942427635
+    },
+    {
+     "epoch": 4,
+     "train_mse": 0.2748550772666931,
+     "val_cos": -0.010996161960065365
+    },
+    {
+     "epoch": 5,
+     "train_mse": 0.2584367096424103,
+     "val_cos": -0.010964338667690754
+    },
+    {
+     "epoch": 6,
+     "train_mse": 0.2427884191274643,
+     "val_cos": -0.010920604690909386
+    },
+    {
+     "epoch": 7,
+     "train_mse": 0.2278977781534195,
+     "val_cos": -0.010867854580283165
+    },
+    {
+     "epoch": 8,
+     "train_mse": 0.2137499898672104,
+     "val_cos": -0.010810294188559055
+    },
+    {
+     "epoch": 9,
+     "train_mse": 0.20032812654972076,
+     "val_cos": -0.010750814341008663
+    },
+    {
+     "epoch": 10,
+     "train_mse": 0.1876133233308792,
+     "val_cos": -0.010691207833588123
+    },
+    {
+     "epoch": 11,
+     "train_mse": 0.17558515071868896,
+     "val_cos": -0.010632806457579136
+    },
+    {
+     "epoch": 12,
+     "train_mse": 0.16422170400619507,
+     "val_cos": -0.010576017200946808
+    },
+    {
+     "epoch": 13,
+     "train_mse": 0.1535000205039978,
+     "val_cos": -0.010520508512854576
+    },
+    {
+     "epoch": 14,
+     "train_mse": 0.1433963030576706,
+     "val_cos": -0.010465601459145546
+    },
+    {
+     "epoch": 15,
+     "train_mse": 0.13388608396053314,
+     "val_cos": -0.010410725139081478
+    },
+    {
+     "epoch": 16,
+     "train_mse": 0.12494444102048874,
+     "val_cos": -0.010355589911341667
+    },
+    {
+     "epoch": 17,
+     "train_mse": 0.11654628068208694,
+     "val_cos": -0.01030023954808712
+    },
+    {
+     "epoch": 18,
+     "train_mse": 0.10866641253232956,
+     "val_cos": -0.010244951583445072
+    },
+    {
+     "epoch": 19,
+     "train_mse": 0.10127978771924973,
+     "val_cos": -0.010190203785896301
+    },
+    {
+     "epoch": 20,
+     "train_mse": 0.09436165541410446,
+     "val_cos": -0.010136774741113186
+    },
+    {
+     "epoch": 21,
+     "train_mse": 0.08788761496543884,
+     "val_cos": -0.01008582767099142
+    },
+    {
+     "epoch": 22,
+     "train_mse": 0.08183382451534271,
+     "val_cos": -0.010038741864264011
+    },
+    {
+     "epoch": 23,
+     "train_mse": 0.07617703825235367,
+     "val_cos": -0.00999678485095501
+    },
+    {
+     "epoch": 24,
+     "train_mse": 0.070894755423069,
+     "val_cos": -0.00996091403067112
+    },
+    {
+     "epoch": 25,
+     "train_mse": 0.0659651830792427,
+     "val_cos": -0.009931706823408604
+    },
+    {
+     "epoch": 26,
+     "train_mse": 0.06136741116642952,
+     "val_cos": -0.009909427724778652
+    },
+    {
+     "epoch": 27,
+     "train_mse": 0.05708135664463043,
+     "val_cos": -0.009894086979329586
+    },
+    {
+     "epoch": 28,
+     "train_mse": 0.05308781564235687,
+     "val_cos": -0.009885518811643124
+    },
+    {
+     "epoch": 29,
+     "train_mse": 0.04936849698424339,
+     "val_cos": -0.009883544407784939
+    },
+    {
+     "epoch": 30,
+     "train_mse": 0.045906003564596176,
+     "val_cos": -0.00988807063549757
+    }
+   ]
+  },
+  "fresh_h256": {
+   "kind": "fresh_bottleneck",
+   "h": 256,
+   "trained": true,
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": 0.0010961449006572366,
+    "rel_l2": 19.314626693725586,
+    "mse": 0.2854680120944977
+   },
+   "params": 39157760,
+   "train_wall_s": 7.62,
+   "size_rel_vs_original": 0.2516849199663016,
+   "fp32_mb": 156.63,
+   "bf16_mb": 78.32,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 46949.16401924184,
+     "ce_loss": 10.756820678710938,
+     "decode_ms_median": 158.11410522460938,
+     "decode_ms_mean": 159.61109924316406,
+     "tok_per_s": 6.265228271484375,
+     "generated": "* +\n\n\n.,______...',...:\n '** is is is the:",
+     "ppl_rel_vs_baseline": 557.8224992627705,
+     "cosine": 0.25397637486457825,
+     "top5_overlap": 0.049999999999999996,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 197.95919799804688,
+     "decode_speedup": 1.2520021393210647
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 16614.465693919225,
+     "ce_loss": 9.718029022216797,
+     "decode_ms_median": 165.9980010986328,
+     "decode_ms_mean": 176.65867614746094,
+     "tok_per_s": 5.660633563995361,
+     "generated": "mostonitorvesterportolass?urlยะ cậnافify沮排毒.\n\n.\n\n Pl2Dep荇 Pomotec臀革eta Pol",
+     "ppl_rel_vs_baseline": 153.53388298955127,
+     "cosine": 0.290237158536911,
+     "top5_overlap": 0.024999999999999998,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 165.65541076660156,
+     "decode_speedup": 0.9979361779674221
+    }
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_mse": 0.33501702547073364,
+     "val_cos": 0.0017218922730535269
+    },
+    {
+     "epoch": 2,
+     "train_mse": 0.300290048122406,
+     "val_cos": 0.0016945722745731473
+    },
+    {
+     "epoch": 3,
+     "train_mse": 0.2680361568927765,
+     "val_cos": 0.00163682468701154
+    },
+    {
+     "epoch": 4,
+     "train_mse": 0.2382262498140335,
+     "val_cos": 0.0015675885370001197
+    },
+    {
+     "epoch": 5,
+     "train_mse": 0.21081192791461945,
+     "val_cos": 0.0014934111386537552
+    },
+    {
+     "epoch": 6,
+     "train_mse": 0.18572880327701569,
+     "val_cos": 0.0014218149008229375
+    },
+    {
+     "epoch": 7,
+     "train_mse": 0.16289764642715454,
+     "val_cos": 0.001358940964564681
+    },
+    {
+     "epoch": 8,
+     "train_mse": 0.14222604036331177,
+     "val_cos": 0.0013084711972624063
+    },
+    {
+     "epoch": 9,
+     "train_mse": 0.12361028790473938,
+     "val_cos": 0.0012722968822345138
+    },
+    {
+     "epoch": 10,
+     "train_mse": 0.1069374606013298,
+     "val_cos": 0.001250916044227779
+    },
+    {
+     "epoch": 11,
+     "train_mse": 0.09208763390779495,
+     "val_cos": 0.0012433156371116638
+    },
+    {
+     "epoch": 12,
+     "train_mse": 0.07893608510494232,
+     "val_cos": 0.0012469353387132287
+    },
+    {
+     "epoch": 13,
+     "train_mse": 0.06735552102327347,
+     "val_cos": 0.0012583878124132752
+    },
+    {
+     "epoch": 14,
+     "train_mse": 0.057217925786972046,
+     "val_cos": 0.0012743044644594193
+    },
+    {
+     "epoch": 15,
+     "train_mse": 0.0483965165913105,
+     "val_cos": 0.0012919942382723093
+    },
+    {
+     "epoch": 16,
+     "train_mse": 0.04076733440160751,
+     "val_cos": 0.0013093099696561694
+    },
+    {
+     "epoch": 17,
+     "train_mse": 0.03421064093708992,
+     "val_cos": 0.0013245034497231245
+    },
+    {
+     "epoch": 18,
+     "train_mse": 0.028612105175852776,
+     "val_cos": 0.0013361575547605753
+    },
+    {
+     "epoch": 19,
+     "train_mse": 0.023863673210144043,
+     "val_cos": 0.0013431512052193284
+    },
+    {
+     "epoch": 20,
+     "train_mse": 0.019864235073328018,
+     "val_cos": 0.0013446834636852145
+    },
+    {
+     "epoch": 21,
+     "train_mse": 0.01652001403272152,
+     "val_cos": 0.0013403312768787146
+    },
+    {
+     "epoch": 22,
+     "train_mse": 0.013744814321398735,
+     "val_cos": 0.0013300601858645678
+    },
+    {
+     "epoch": 23,
+     "train_mse": 0.011459993198513985,
+     "val_cos": 0.0013140960363671184
+    },
+    {
+     "epoch": 24,
+     "train_mse": 0.009594387374818325,
+     "val_cos": 0.0012928704963997006
+    },
+    {
+     "epoch": 25,
+     "train_mse": 0.008084065280854702,
+     "val_cos": 0.0012669574934989214
+    },
+    {
+     "epoch": 26,
+     "train_mse": 0.0068720378912985325,
+     "val_cos": 0.001237075193785131
+    },
+    {
+     "epoch": 27,
+     "train_mse": 0.0059078894555568695,
+     "val_cos": 0.001204064697958529
+    },
+    {
+     "epoch": 28,
+     "train_mse": 0.005147374700754881,
+     "val_cos": 0.0011689172824844718
+    },
+    {
+     "epoch": 29,
+     "train_mse": 0.004551995545625687,
+     "val_cos": 0.001132644945755601
+    },
+    {
+     "epoch": 30,
+     "train_mse": 0.004088560119271278,
+     "val_cos": 0.0010961449006572366
+    }
+   ]
+  },
+  "fresh_h128_untrained": {
+   "kind": "fresh_bottleneck_control",
+   "h": 128,
+   "trained": false,
+   "val": {
+    "finite_frac": 1.0,
+    "cosine": -0.0009391485946252942,
+    "rel_l2": 20.433713912963867,
+    "mse": 0.32027021050453186
+   },
+   "params": 19578880,
+   "train_wall_s": 0.0,
+   "size_rel_vs_original": 0.1258424599831508,
+   "fp32_mb": 78.32,
+   "bf16_mb": 39.16,
+   "after": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 33380247.274456196,
+     "ce_loss": 17.323474884033203,
+     "decode_ms_median": 162.131591796875,
+     "decode_ms_mean": 165.08868408203125,
+     "tok_per_s": 6.057350158691406,
+     "generated": "posomalAP orgAPうち� (Motgh (Assistant\nA evil (魔\n美德 sing.gif v......",
+     "ppl_rel_vs_baseline": 397314.5560400567,
+     "cosine": 0.2164754718542099,
+     "top5_overlap": 0.008333333333333333,
+     "baseline_ppl": 84.01444838241082,
+     "baseline_decode_ms_median": 197.95919799804688,
+     "decode_speedup": 1.2209785631788415
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 58682236.78017793,
+     "ce_loss": 17.88764762878418,
+     "decode_ms_median": 164.91738891601562,
+     "decode_ms_mean": 191.3556365966797,
+     "tok_per_s": 5.225872039794922,
+     "generated": "tkerton垩etakemeeme冲ço mấticio处白色weet포極ustوةelandโตوةarat.还1",
+     "ppl_rel_vs_baseline": 545812.1533818825,
+     "cosine": 0.2810012996196747,
+     "top5_overlap": 0.03333333333333333,
+     "baseline_ppl": 107.51341629746405,
+     "baseline_decode_ms_median": 165.65541076660156,
+     "decode_speedup": 1.0044751002634524
+    }
+   },
+   "history": []
+  }
+ }
+}

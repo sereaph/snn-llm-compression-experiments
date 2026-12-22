@@ -1,0 +1,23 @@
+# 权重、检查点与训练语料（体积大，可脚本重建或自行下载）
+crippled_model/weights/
+crippled_model/checkpoints/
+sub_weights/
+crippled_model/data/**/*.txt
+crippled_model/data/**/*.jsonl
+crippled_model/data/**/*.pt
+*.safetensors
+*.bin
+*.logits.pt
+baseline_qwen17b_gpu_logits.pt
+
+# 生成的中间产物与过时副本
+__pycache__/
+*.pyc
+*.tmp
+SNN可行性复盘报告_E21.docx
+~$*.docx
+.cache/
+
+# 编辑器
+.vscode/
+.idea/

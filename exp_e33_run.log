@@ -1,0 +1,70 @@
+loading tokenizer ...
+loading 1.7B (bf16, cuda, eager) ...
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 9/311 [00:00<00:04, 63.13it/s]
+Loading weights:   7%|▋         | 23/311 [00:00<00:03, 77.67it/s]
+Loading weights:  11%|█         | 34/311 [00:00<00:03, 71.65it/s]
+Loading weights:  14%|█▎        | 42/311 [00:00<00:03, 73.66it/s]
+Loading weights:  17%|█▋        | 54/311 [00:00<00:03, 73.39it/s]
+Loading weights:  21%|██        | 66/311 [00:00<00:02, 85.29it/s]
+Loading weights:  24%|██▍       | 75/311 [00:01<00:03, 74.43it/s]
+Loading weights:  29%|██▊       | 89/311 [00:01<00:02, 86.19it/s]
+Loading weights:  32%|███▏      | 100/311 [00:01<00:02, 90.09it/s]
+Loading weights:  35%|███▌      | 110/311 [00:01<00:02, 91.60it/s]
+Loading weights:  39%|███▊      | 120/311 [00:01<00:02, 91.53it/s]
+Loading weights:  42%|████▏     | 130/311 [00:01<00:02, 86.31it/s]
+Loading weights:  45%|████▍     | 139/311 [00:01<00:02, 71.46it/s]
+Loading weights:  47%|████▋     | 147/311 [00:01<00:02, 69.04it/s]
+Loading weights:  50%|████▉     | 155/311 [00:02<00:02, 68.84it/s]
+Loading weights:  53%|█████▎    | 165/311 [00:02<00:02, 66.73it/s]
+Loading weights:  56%|█████▌    | 174/311 [00:02<00:02, 62.92it/s]
+Loading weights:  60%|█████▉    | 186/311 [00:02<00:01, 70.22it/s]
+Loading weights:  62%|██████▏   | 194/311 [00:02<00:02, 58.16it/s]
+Loading weights:  67%|██████▋   | 207/311 [00:02<00:01, 64.21it/s]
+Loading weights:  71%|███████   | 221/311 [00:02<00:01, 73.90it/s]
+Loading weights:  74%|███████▎  | 229/311 [00:03<00:01, 69.54it/s]
+Loading weights:  77%|███████▋  | 241/311 [00:03<00:01, 65.60it/s]
+Loading weights:  81%|████████▏ | 253/311 [00:03<00:00, 72.54it/s]
+Loading weights:  84%|████████▍ | 262/311 [00:03<00:00, 74.40it/s]
+Loading weights:  87%|████████▋ | 270/311 [00:03<00:00, 73.62it/s]
+Loading weights:  89%|████████▉ | 278/311 [00:03<00:00, 67.95it/s]
+Loading weights:  92%|█████████▏| 287/311 [00:03<00:00, 66.60it/s]
+Loading weights:  95%|█████████▍| 295/311 [00:04<00:00, 67.93it/s]
+Loading weights:  97%|█████████▋| 302/311 [00:04<00:00, 68.20it/s]
+Loading weights: 100%|██████████| 311/311 [00:04<00:00, 74.51it/s]
+layers=28, hidden=2048, intermediate=6144, teacher FFN params=37,748,736
+capturing teacher FFN I/O on corpus ...
+calibration tokens T=261
+
+========== layer 3 ==========
+pristine proxy cos=1.000
+round 0: |R|=4608 |C|=2048 frac=0.750 proxy cos=0.891
+round 1: 无可接受候选 -> 到裁剪天花板
+pruned proxy=0.891 dist proxy=0.832 stu params=18,874,368
+
+========== layer 7 ==========
+pristine proxy cos=1.000
+round 0: |R|=4608 |C|=2048 frac=0.750 proxy cos=0.891
+round 1: 无可接受候选 -> 到裁剪天花板
+pruned proxy=0.891 dist proxy=0.859 stu params=18,874,368
+
+========== layer 11 ==========
+pristine proxy cos=1.000
+round 0: |R|=4608 |C|=2048 frac=0.750 proxy cos=0.887
+round 1: 无可接受候选 -> 到裁剪天花板
+pruned proxy=0.887 dist proxy=0.855 stu params=18,874,368
+
+========== layer 15 ==========
+pristine proxy cos=1.000
+round 0: |R|=4608 |C|=2048 frac=0.750 proxy cos=0.879
+round 1: 无可接受候选 -> 到裁剪天花板
+pruned proxy=0.879 dist proxy=0.855 stu params=18,874,368
+
+========== layer 22 ==========
+pristine proxy cos=1.000
+round 0: |R|=3687 |C|=2048 frac=0.600 proxy cos=0.852
+round 1: 无可接受候选 -> 到裁剪天花板
+pruned proxy=0.852 dist proxy=0.855 stu params=15,101,952
+
+saved C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_e33_freeline_prune.json

@@ -1,0 +1,83 @@
+{
+ "bandwidth_b": 0.06744868038222196,
+ "mask_definition": "main |u-v|<=b OR anti |u+v-1|<=b, u=i/(m-1), v=j/(n-1)",
+ "total_params": 595984384,
+ "total_zeroed": 149929692,
+ "zeroed_fraction": 0.25156647728541826,
+ "remaining_fraction": 0.7484335227145817,
+ "per_module": {
+  "embed": {
+   "zeroed": 39126300,
+   "params": 155582464,
+   "fraction": 0.2514827120876553
+  },
+  "layers": {
+   "zeroed": 110803392,
+   "params": 440401920,
+   "fraction": 0.2515960693359375
+  }
+ },
+ "baseline_ppl": {
+  "EN": 36.95208234834968,
+  "ZH": 137.40871483655675
+ },
+ "variant_xband": {
+  "EN": {
+   "ppl_base": 36.95208234834968,
+   "ppl_cand": 2078667.0319893304,
+   "ppl_delta": 2078630.0799069821,
+   "ppl_rel": 56252.04177430656,
+   "top1_same": false,
+   "top5_overlap": 0.0,
+   "cosine": 0.3868483603000641,
+   "max_abs_diff": 22.126426696777344,
+   "mean_abs_diff": 3.6111161708831787,
+   "base_top1": " This",
+   "cand_top1": " ",
+   "base_top5": [
+    " This",
+    " The",
+    " We",
+    " In",
+    " To"
+   ],
+   "cand_top5": [
+    " ",
+    ",",
+    "\n",
+    " or",
+    "1"
+   ],
+   "latency_ms": 221.83470000163652
+  },
+  "ZH": {
+   "ppl_base": 137.40871483655675,
+   "ppl_cand": 503668.20363989024,
+   "ppl_delta": 503530.79492505366,
+   "ppl_rel": 3664.474960878481,
+   "top1_same": false,
+   "top5_overlap": 0.0,
+   "cosine": 0.47143471240997314,
+   "max_abs_diff": 18.258541107177734,
+   "mean_abs_diff": 3.1839141845703125,
+   "base_top1": "在",
+   "cand_top1": "entication",
+   "base_top5": [
+    "在",
+    "这",
+    "这个",
+    "这种",
+    "该"
+   ],
+   "cand_top5": [
+    "entication",
+    "**",
+    "atch",
+    "ature",
+    "ter"
+   ],
+   "latency_ms": 207.67289999639615
+  }
+ },
+ "limitation": "保形置零；稠密布局权重字节未减少，物理内缩与稀疏存储的体积/GEMM 收益未测；未重训。"
+}

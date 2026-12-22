@@ -1,0 +1,286 @@
+{
+ "layers": 28,
+ "d": 1024,
+ "intermediate": 3072,
+ "hidden_sub": 512,
+ "N": 2048,
+ "epochs": 20,
+ "n_gen": 24,
+ "warmup": 2,
+ "arms": {
+  "alt8": [
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26
+  ],
+  "alt14_even": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26
+  ],
+  "alt14_odd": [
+   1,
+   3,
+   5,
+   7,
+   9,
+   11,
+   13,
+   15,
+   17,
+   19,
+   21,
+   23,
+   25,
+   27
+  ]
+ },
+ "per_layer_real_cos": {
+  "0": 0.3481,
+  "1": 0.5232,
+  "2": 0.4466,
+  "3": 0.4147,
+  "4": 0.4022,
+  "5": 0.387,
+  "6": 0.4275,
+  "7": 0.3998,
+  "8": 0.3893,
+  "9": 0.4503,
+  "10": 0.5053,
+  "11": 0.467,
+  "12": 0.446,
+  "13": 0.3917,
+  "14": 0.508,
+  "15": 0.4859,
+  "16": 0.6531,
+  "17": 0.5053,
+  "18": 0.4662,
+  "19": 0.5567,
+  "20": 0.5969,
+  "21": 0.6526,
+  "22": 0.6862,
+  "23": 0.6435,
+  "24": 0.673,
+  "25": 0.6333,
+  "26": 0.6658,
+  "27": 0.8584
+ },
+ "mac": {
+  "baseline": {
+   "ffn_mac": 264241152,
+   "mac_ratio_vs_baseline": 1.0
+  },
+  "alt8": {
+   "ffn_mac": 201326592,
+   "mac_ratio_vs_baseline": 0.7619047619047619
+  },
+  "alt14_even": {
+   "ffn_mac": 154140672,
+   "mac_ratio_vs_baseline": 0.5833333333333334
+  },
+  "alt14_odd": {
+   "ffn_mac": 154140672,
+   "mac_ratio_vs_baseline": 0.5833333333333334
+  }
+ },
+ "results": {
+  "baseline": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 84.01444838241082,
+    "ce_loss": 4.430988788604736,
+    "decode_ms_median": 143.185791015625,
+    "decode_ms_mean": 145.47874450683594,
+    "tok_per_s": 6.873856544494629,
+    "generated": " Instructions: \n- You are given a list of numbers, and you need to find the sum of all the numbers in"
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 107.51341629746405,
+    "ce_loss": 4.677615642547607,
+    "decode_ms_median": 141.47608947753906,
+    "decode_ms_mean": 144.72335815429688,
+    "tok_per_s": 6.909734725952148,
+    "generated": "Question\nThe following is a list of numbers: 1, 2, 3, 4, 5"
+   }
+  },
+  "alt8": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 367.80387881094725,
+    "ce_loss": 5.907549858093262,
+    "decode_ms_median": 131.5991973876953,
+    "decode_ms_mean": 133.1837921142578,
+    "tok_per_s": 7.508420944213867,
+    "generated": "RODUCTION\n\nThis is the first paragraph of the the text, the second paragraph, the third, and the fourth,",
+    "ppl_rel": 3.3778645922520907,
+    "cosine": 0.44002780318260193,
+    "top5_overlap": 0.075,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 143.185791015625,
+    "decode_speedup": 1.0880445615013534
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 218.86548082388956,
+    "ce_loss": 5.388457298278809,
+    "decode_ms_median": 147.21469116210938,
+    "decode_ms_mean": 147.850830078125,
+    "tok_per_s": 6.763574123382568,
+    "generated": "RODUCTION of the\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "ppl_rel": 1.0357038996727705,
+    "cosine": 0.2534092366695404,
+    "top5_overlap": 0.041666666666666664,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 141.47608947753906,
+    "decode_speedup": 0.9610188246888274
+   }
+  },
+  "alt14_even": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 16272019.254602732,
+    "ce_loss": 16.604957580566406,
+    "decode_ms_median": 127.59590148925781,
+    "decode_ms_mean": 129.62193298339844,
+    "tok_per_s": 7.714743614196777,
+    "generated": "赌电电电硬leclecitoitoitoitoitoitoitoitoitoitoitoitoitoitoitoitoito",
+    "ppl_rel": 193680.20088745863,
+    "cosine": 0.11836123466491699,
+    "top5_overlap": 0.0,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 143.185791015625,
+    "decode_speedup": 1.1221817420811098
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 35648627.02307576,
+    "ce_loss": 17.38922119140625,
+    "decode_ms_median": 120.26409912109375,
+    "decode_ms_mean": 122.23192596435547,
+    "tok_per_s": 8.181168556213379,
+    "generated": "etimecoldheadheadhead/recatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatory",
+    "ppl_rel": 331572.7537764077,
+    "cosine": 0.276294469833374,
+    "top5_overlap": 0.0,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 141.47608947753906,
+    "decode_speedup": 1.1763784081156836
+   }
+  },
+  "alt14_odd": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 14893.678932294188,
+    "ce_loss": 9.608692169189453,
+    "decode_ms_median": 135.79901123046875,
+    "decode_ms_mean": 135.3672637939453,
+    "tok_per_s": 7.38731050491333,
+    "generated": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "ppl_rel": 176.27520943186138,
+    "cosine": 0.2155868262052536,
+    "top5_overlap": 0.025000000000000005,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 143.185791015625,
+    "decode_speedup": 1.0543949452814492
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 2680.721534692569,
+    "ce_loss": 7.89384126663208,
+    "decode_ms_median": 126.40589141845703,
+    "decode_ms_mean": 127.81022644042969,
+    "tok_per_s": 7.824100017547607,
+    "generated": "                        ",
+    "ppl_rel": 23.93383269745285,
+    "cosine": 0.4318525791168213,
+    "top5_overlap": 0.08333333333333333,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 141.47608947753906,
+    "decode_speedup": 1.1192206936715734
+   }
+  }
+ },
+ "contiguous_e14": {
+  "last8": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 671.4076817549019,
+    "ce_loss": 6.509376525878906,
+    "decode_ms_median": 125.7306900024414,
+    "decode_ms_mean": 125.50051879882812,
+    "tok_per_s": 7.968094825744629,
+    "generated": "duce\n\n# F\n\n# F\n\n# F\n\n# F\n\n# F\n\n# F\n\n# F",
+    "ppl_rel": 6.991574005209646,
+    "cosine": 0.39308276772499084,
+    "top5_overlap": 0.025000000000000005,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 136.9224090576172,
+    "decode_speedup": 1.0890134226970238
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 336.1427353098281,
+    "ce_loss": 5.817535877227783,
+    "decode_ms_median": 131.78158569335938,
+    "decode_ms_mean": 132.48663330078125,
+    "tok_per_s": 7.547931671142578,
+    "generated": "duce\n分布的统计方法\n分布的统计方法\n分布的统计方法\n分布的统计方法\n分布的",
+    "ppl_rel": 2.1265189674542673,
+    "cosine": 0.31474101543426514,
+    "top5_overlap": 0.016666666666666666,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 137.14849853515625,
+    "decode_speedup": 1.0407258177503271
+   }
+  },
+  "last14": {
+   "EN": {
+    "prompt_tokens": 34,
+    "ppl": 1775.4803861709547,
+    "ce_loss": 7.481826305389404,
+    "decode_ms_median": 117.42389678955078,
+    "decode_ms_mean": 117.78400421142578,
+    "tok_per_s": 8.490117073059082,
+    "generated": "fection\n\n\nr\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "ppl_rel": 20.13303628549048,
+    "cosine": 0.2083340734243393,
+    "top5_overlap": 0.008333333333333333,
+    "baseline_ppl": 84.01444838241082,
+    "baseline_decode_ms_median": 136.9224090576172,
+    "decode_speedup": 1.1660523351819263
+   },
+   "ZH": {
+    "prompt_tokens": 40,
+    "ppl": 812.8082631686146,
+    "ce_loss": 6.70049524307251,
+    "decode_ms_median": 120.3302001953125,
+    "decode_ms_mean": 120.69154357910156,
+    "tok_per_s": 8.285584449768066,
+    "generated": "duce\n\n\n\n\n\n显示的数据的的的的的的的的的的的的的的的的",
+    "ppl_rel": 6.560063582388337,
+    "cosine": 0.2871631681919098,
+    "top5_overlap": 0.024999999999999998,
+    "baseline_ppl": 107.51341629746405,
+    "baseline_decode_ms_median": 137.14849853515625,
+    "decode_speedup": 1.139767891290344
+   }
+  }
+ }
+}

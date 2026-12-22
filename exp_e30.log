@@ -1,0 +1,76 @@
+loading tokenizer ...
+loading 1.7B (bf16, cuda, eager) ...
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 9/311 [00:00<00:04, 74.36it/s]
+Loading weights:   7%|▋         | 22/311 [00:00<00:02, 97.46it/s]
+Loading weights:  10%|█         | 32/311 [00:00<00:02, 97.38it/s]
+Loading weights:  14%|█▎        | 42/311 [00:00<00:03, 77.16it/s]
+Loading weights:  17%|█▋        | 53/311 [00:00<00:03, 84.69it/s]
+Loading weights:  20%|█▉        | 62/311 [00:00<00:03, 76.22it/s]
+Loading weights:  23%|██▎       | 70/311 [00:00<00:03, 72.60it/s]
+Loading weights:  25%|██▌       | 78/311 [00:01<00:03, 68.50it/s]
+Loading weights:  28%|██▊       | 88/311 [00:01<00:03, 72.38it/s]
+Loading weights:  31%|███       | 96/311 [00:01<00:03, 68.45it/s]
+Loading weights:  33%|███▎      | 103/311 [00:01<00:03, 58.08it/s]
+Loading weights:  35%|███▌      | 110/311 [00:01<00:03, 60.00it/s]
+Loading weights:  38%|███▊      | 117/311 [00:01<00:03, 62.23it/s]
+Loading weights:  40%|███▉      | 124/311 [00:01<00:03, 60.21it/s]
+Loading weights:  42%|████▏     | 131/311 [00:01<00:02, 60.22it/s]
+Loading weights:  45%|████▌     | 141/311 [00:02<00:02, 60.65it/s]
+Loading weights:  49%|████▊     | 151/311 [00:02<00:02, 69.31it/s]
+Loading weights:  51%|█████     | 159/311 [00:02<00:02, 64.02it/s]
+Loading weights:  53%|█████▎    | 166/311 [00:02<00:02, 59.37it/s]
+Loading weights:  56%|█████▌    | 173/311 [00:02<00:02, 57.08it/s]
+Loading weights:  59%|█████▉    | 183/311 [00:02<00:01, 67.38it/s]
+Loading weights:  61%|██████▏   | 191/311 [00:02<00:01, 62.88it/s]
+Loading weights:  64%|██████▍   | 199/311 [00:03<00:01, 58.49it/s]
+Loading weights:  67%|██████▋   | 209/311 [00:03<00:01, 57.75it/s]
+Loading weights:  70%|███████   | 218/311 [00:03<00:01, 58.00it/s]
+Loading weights:  73%|███████▎  | 228/311 [00:03<00:01, 60.94it/s]
+Loading weights:  77%|███████▋  | 238/311 [00:03<00:01, 62.50it/s]
+Loading weights:  79%|███████▉  | 246/311 [00:03<00:00, 66.35it/s]
+Loading weights:  81%|████████▏ | 253/311 [00:03<00:00, 62.71it/s]
+Loading weights:  84%|████████▍ | 261/311 [00:03<00:00, 65.62it/s]
+Loading weights:  86%|████████▌ | 268/311 [00:04<00:00, 61.50it/s]
+Loading weights:  89%|████████▊ | 276/311 [00:04<00:00, 57.08it/s]
+Loading weights:  92%|█████████▏| 285/311 [00:04<00:00, 56.54it/s]
+Loading weights:  96%|█████████▌| 298/311 [00:04<00:00, 64.33it/s]
+Loading weights: 100%|██████████| 311/311 [00:04<00:00, 66.91it/s]
+layers=28, hidden=2048, inter=6144, vocab=151936, teacher FFN=37,748,736, h=2304
+capturing teacher corpus I/O ...
+corpus tokens per layer: 336
+capturing teacher eval-prompt I/O (recon reference) ...
+
+===== Stage A: standalone =====
+L0 corpus_val cos=0.570 eval_recon=0.299 EN ppl=478.6 cos=-0.707 ZH ppl=66981.8 cos=-0.359
+L2 corpus_val cos=0.184 eval_recon=0.111 EN ppl=1716.0 cos=0.400 ZH ppl=454.5 cos=0.357
+L27 corpus_val cos=0.914 eval_recon=0.832 EN ppl=73.1 cos=0.573 ZH ppl=183.4 cos=0.865
+
+===== Stage B: coupled window retrain =====
+
+-- window w_L0 [0, 1] --
+  epoch 01 mse=0.6111 kl=339.5855
+  epoch 05 mse=27.7231 kl=284.5562
+  epoch 10 mse=11.5944 kl=197.9999
+  epoch 15 mse=9.0586 kl=173.2412
+  epoch 20 mse=13.9045 kl=194.1344
+w_L0 EN ppl=25822.8 cos=0.524 ZH ppl=52020.6 cos=0.543
+
+-- window w_L2 [1, 2, 3] --
+  epoch 01 mse=1148.1800 kl=414.5925
+  epoch 05 mse=962.8207 kl=223.8877
+  epoch 10 mse=583.4506 kl=170.4957
+  epoch 15 mse=116.8463 kl=136.7453
+  epoch 20 mse=51.9173 kl=166.4362
+w_L2 EN ppl=50716.0 cos=0.894 ZH ppl=33750.2 cos=0.920
+
+-- window w_L27 [26, 27] --
+  epoch 01 mse=1309.9412 kl=84.9250
+  epoch 05 mse=744.5208 kl=35.8508
+  epoch 10 mse=187.5518 kl=89.1380
+  epoch 15 mse=125.7728 kl=38.8228
+  epoch 20 mse=81.1942 kl=26.1745
+w_L27 EN ppl=153.6 cos=0.683 ZH ppl=514.9 cos=0.519
+
+saved C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_e30_capacity_couple.json

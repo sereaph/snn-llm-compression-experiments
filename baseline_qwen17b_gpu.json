@@ -1,0 +1,46 @@
+{
+ "model_path": "D:\\models\\Qwen3-1.7B",
+ "device": "cuda:0",
+ "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "dtype": "torch.bfloat16",
+ "cuda_runtime": "13.0",
+ "vram_free_MB": 866.0,
+ "vram_total_MB": 6140.5,
+ "config": {
+  "hidden_size": 2048,
+  "intermediate_size": 6144,
+  "num_hidden_layers": 28,
+  "num_attention_heads": 16,
+  "num_key_value_heads": 8,
+  "vocab_size": 151936,
+  "tie_word_embeddings": true
+ },
+ "n_gen": 24,
+ "warmup": 1,
+ "prompts": {
+  "EN": "Transformers process text through stacked self-attention and feed-forward layers. Converting such a model to spiking neurons requires replacing continuous activations with binary events while preserving the output",
+  "ZH": "语言模型由自注意力与前馈网络堆叠而成。把这类模型转换为脉冲神经元，需要把连续激活替换为二值脉冲事件，同时尽量保持输出分布"
+ },
+ "results": {
+  "EN": {
+   "prompt_tokens": 34,
+   "ppl": 45.59389894165418,
+   "ce_loss": 3.8197739124298096,
+   "decode_ms_median": 57.407901763916016,
+   "decode_ms_mean": 59.23582077026367,
+   "tok_per_s": 16.881675720214844,
+   "generated": ": 1000000000000000000000"
+  },
+  "ZH": {
+   "prompt_tokens": 40,
+   "ppl": 75.66212710822329,
+   "ce_loss": 4.326277732849121,
+   "decode_ms_median": 53.78730010986328,
+   "decode_ms_mean": 56.48823165893555,
+   "tok_per_s": 17.702802658081055,
+   "generated": ": 1. 1. 1. 1. 1. 1. 1. 1"
+  }
+ },
+ "vram_alloc_MB": 3303.8,
+ "vram_reserved_MB": 4212.0
+}

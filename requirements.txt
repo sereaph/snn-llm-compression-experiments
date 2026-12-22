@@ -1,0 +1,10 @@
+# 实测环境（Windows + RTX 4050 6GB，CUDA 13.1）；版本按本机记录，未强制锁定
+torch==2.14.1
+transformers==5.23.0
+numpy==2.5.4
+matplotlib==3.11.2
+safetensors==0.8.0
+python-docx
+spikingjelly
+modelscope
+huggingface_hub

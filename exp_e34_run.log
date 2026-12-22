@@ -1,0 +1,117 @@
+loading tokenizer ...
+loading 1.7B (bf16, cuda, eager) ...
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/311 [00:00<01:07,  4.60it/s]
+Loading weights:   1%|          | 2/311 [00:00<01:05,  4.74it/s]
+Loading weights:   4%|▍         | 12/311 [00:00<00:10, 28.08it/s]
+Loading weights:   7%|▋         | 21/311 [00:00<00:08, 35.56it/s]
+Loading weights:  10%|█         | 32/311 [00:00<00:05, 48.87it/s]
+Loading weights:  14%|█▎        | 42/311 [00:01<00:05, 45.28it/s]
+Loading weights:  17%|█▋        | 54/311 [00:01<00:04, 55.96it/s]
+Loading weights:  20%|█▉        | 62/311 [00:01<00:04, 55.75it/s]
+Loading weights:  23%|██▎       | 71/311 [00:01<00:03, 61.26it/s]
+Loading weights:  25%|██▌       | 78/311 [00:01<00:04, 57.84it/s]
+Loading weights:  29%|██▊       | 89/311 [00:01<00:03, 58.22it/s]
+Loading weights:  32%|███▏      | 98/311 [00:01<00:03, 63.94it/s]
+Loading weights:  34%|███▍      | 105/311 [00:02<00:03, 57.73it/s]
+Loading weights:  36%|███▌      | 112/311 [00:02<00:03, 51.51it/s]
+Loading weights:  39%|███▊      | 120/311 [00:02<00:04, 46.16it/s]
+Loading weights:  42%|████▏     | 131/311 [00:02<00:03, 51.57it/s]
+Loading weights:  46%|████▋     | 144/311 [00:02<00:02, 63.85it/s]
+Loading weights:  49%|████▉     | 152/311 [00:02<00:02, 66.30it/s]
+Loading weights:  51%|█████▏    | 160/311 [00:03<00:02, 55.80it/s]
+Loading weights:  54%|█████▎    | 167/311 [00:03<00:02, 54.84it/s]
+Loading weights:  57%|█████▋    | 177/311 [00:03<00:02, 55.23it/s]
+Loading weights:  59%|█████▉    | 183/311 [00:03<00:02, 54.62it/s]
+Loading weights:  61%|██████    | 189/311 [00:03<00:02, 55.01it/s]
+Loading weights:  63%|██████▎   | 196/311 [00:03<00:01, 58.40it/s]
+Loading weights:  65%|██████▍   | 202/311 [00:03<00:02, 52.57it/s]
+Loading weights:  67%|██████▋   | 209/311 [00:04<00:02, 48.81it/s]
+Loading weights:  71%|███████   | 221/311 [00:04<00:01, 52.24it/s]
+Loading weights:  73%|███████▎  | 227/311 [00:04<00:01, 45.61it/s]
+Loading weights:  78%|███████▊  | 242/311 [00:04<00:01, 65.86it/s]
+Loading weights:  80%|████████  | 250/311 [00:04<00:00, 62.92it/s]
+Loading weights:  83%|████████▎ | 257/311 [00:04<00:01, 51.64it/s]
+Loading weights:  85%|████████▌ | 265/311 [00:05<00:00, 47.95it/s]
+Loading weights:  88%|████████▊ | 274/311 [00:05<00:00, 54.81it/s]
+Loading weights:  90%|█████████ | 281/311 [00:05<00:00, 52.73it/s]
+Loading weights:  92%|█████████▏| 287/311 [00:05<00:00, 45.33it/s]
+Loading weights:  95%|█████████▌| 296/311 [00:05<00:00, 43.73it/s]
+Loading weights: 100%|██████████| 311/311 [00:05<00:00, 52.81it/s]
+layers=28, hidden=2048, intermediate=6144, h=461, teacher FFN/layer=37,748,736
+total params=1,720,574,976, layer params min/max=50336000/50336000
+capturing teacher FFN I/O on corpus ...
+calibration tokens T=336
+
+===== distill layer 3 =====
+recon cos=0.723 wall=1.35s
+
+===== distill layer 4 =====
+recon cos=0.715 wall=0.52s
+
+===== distill layer 6 =====
+recon cos=0.715 wall=0.48s
+
+===== distill layer 7 =====
+recon cos=0.715 wall=0.49s
+
+===== distill layer 8 =====
+recon cos=0.711 wall=0.60s
+
+===== distill layer 11 =====
+recon cos=0.711 wall=0.57s
+
+===== distill layer 12 =====
+recon cos=0.715 wall=0.46s
+
+===== distill layer 13 =====
+recon cos=0.707 wall=0.38s
+
+===== distill layer 15 =====
+recon cos=0.695 wall=0.47s
+
+===== distill layer 16 =====
+recon cos=0.641 wall=0.52s
+
+===== distill layer 17 =====
+recon cos=0.684 wall=0.44s
+
+===== distill layer 18 =====
+recon cos=0.691 wall=0.52s
+
+===== distill layer 19 =====
+recon cos=0.664 wall=0.58s
+
+===== distill layer 20 =====
+recon cos=0.691 wall=0.56s
+
+===== distill layer 21 =====
+recon cos=0.680 wall=0.45s
+
+===== distill layer 22 =====
+recon cos=0.723 wall=0.62s
+
+===== distill layer 23 =====
+recon cos=0.707 wall=0.44s
+
+===== distill layer 25 =====
+recon cos=0.699 wall=0.48s
+
+===== arm baseline =====
+  EN ppl=45.6 rel=+0.00 cos=1.000 top5=1.000
+  ZH ppl=75.7 rel=+0.00 cos=1.000 top5=1.000
+
+===== arm del6 =====
+  EN ppl=16822140.8 rel=+368954.96 cos=-0.669 top5=0.017
+  ZH ppl=25025267.6 rel=+330749.25 cos=-0.573 top5=0.000
+
+===== arm distill18 =====
+  EN ppl=17679.1 rel=+386.75 cos=0.903 top5=0.125
+  ZH ppl=8784.3 rel=+115.10 cos=0.949 top5=0.167
+
+===== arm combo =====
+  EN ppl=2082514.4 rel=+45674.29 cos=-0.791 top5=0.250
+  ZH ppl=4024485.7 rel=+53189.23 cos=-0.685 top5=0.025
+
+saved C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_e34_delete_distill_combo.json

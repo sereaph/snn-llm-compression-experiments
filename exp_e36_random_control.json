@@ -1,0 +1,153 @@
+{
+ "model_path": "D:\\models\\Qwen3-1.7B",
+ "device": "cuda:0",
+ "dtype": "torch.bfloat16",
+ "config": {
+  "layers": 28,
+  "hidden_size": 2048,
+  "intermediate_size": 6144,
+  "vocab_size": 151936,
+  "num_attention_heads": 16,
+  "num_key_value_heads": 8,
+  "head_dim": 128
+ },
+ "arms": [
+  "teacher",
+  "crippled",
+  "random_students",
+  "random_full"
+ ],
+ "baseline": {
+  "EN": {
+   "prompt_tokens": 34,
+   "ppl": 45.59389894165418,
+   "ce_loss": 3.8197739124298096,
+   "decode_ms_median": 60.614501953125,
+   "tok_per_s": 16.46152114868164
+  },
+  "ZH": {
+   "prompt_tokens": 40,
+   "ppl": 75.66212710822329,
+   "ce_loss": 4.326277732849121,
+   "decode_ms_median": 55.18159866333008,
+   "tok_per_s": 17.566707611083984
+  }
+ },
+ "results": {
+  "teacher": {
+   "e2e": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 45.59389894165418,
+     "ce_loss": 3.8197739124298096,
+     "decode_ms_median": 57.39939880371094,
+     "tok_per_s": 17.050823211669922,
+     "ppl_rel": 0.0,
+     "cosine": 1.0,
+     "top5_overlap": 1.0,
+     "baseline_ppl": 45.59389894165418
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 75.66212710822329,
+     "ce_loss": 4.326277732849121,
+     "decode_ms_median": 58.55010223388672,
+     "tok_per_s": 16.368019104003906,
+     "ppl_rel": 0.0,
+     "cosine": 1.0,
+     "top5_overlap": 1.0,
+     "baseline_ppl": 75.66212710822329
+    }
+   }
+  },
+  "crippled": {
+   "e2e": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 157968.0516076202,
+     "ce_loss": 11.970148086547852,
+     "decode_ms_median": 62.41299819946289,
+     "tok_per_s": 15.557718276977539,
+     "ppl_rel": 3463.6752147643597,
+     "cosine": -0.37299495935440063,
+     "top5_overlap": 0.0,
+     "baseline_ppl": 45.59389894165418
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 121058.25753030233,
+     "ce_loss": 11.70402717590332,
+     "decode_ms_median": 63.31049728393555,
+     "tok_per_s": 15.479360580444336,
+     "ppl_rel": 1598.9848557937937,
+     "cosine": -0.7920631170272827,
+     "top5_overlap": 0.06666666666666667,
+     "baseline_ppl": 75.66212710822329
+    }
+   }
+  },
+  "random_students": {
+   "e2e": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 17407819.128587715,
+     "ce_loss": 16.67243003845215,
+     "decode_ms_median": 66.98360443115234,
+     "tok_per_s": 14.607836723327637,
+     "ppl_rel": 381800.5026717552,
+     "cosine": -0.3217957019805908,
+     "top5_overlap": 0.0,
+     "baseline_ppl": 45.59389894165418
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 94746768.16194567,
+     "ce_loss": 18.366718292236328,
+     "decode_ms_median": 61.85029983520508,
+     "tok_per_s": 15.883805274963379,
+     "ppl_rel": 1252234.0584516963,
+     "cosine": -0.3085985779762268,
+     "top5_overlap": 0.0,
+     "baseline_ppl": 75.66212710822329
+    }
+   }
+  },
+  "random_full": {
+   "e2e": {
+    "EN": {
+     "prompt_tokens": 34,
+     "ppl": 234648.23966026242,
+     "ce_loss": 12.365842819213867,
+     "decode_ms_median": 64.19630432128906,
+     "tok_per_s": 14.904199600219727,
+     "ppl_rel": 5145.483303841555,
+     "cosine": -0.0019597976934164762,
+     "top5_overlap": 0.0,
+     "baseline_ppl": 45.59389894165418
+    },
+    "ZH": {
+     "prompt_tokens": 40,
+     "ppl": 181396.30470784203,
+     "ce_loss": 12.108439445495605,
+     "decode_ms_median": 65.50049591064453,
+     "tok_per_s": 14.757896423339844,
+     "ppl_rel": 2396.451824852636,
+     "cosine": 0.0013580322265625,
+     "top5_overlap": 0.0,
+     "baseline_ppl": 75.66212710822329
+    }
+   }
+  }
+ },
+ "pairwise_cos_to_crippled": {
+  "random_students": {
+   "EN": 0.19940543174743652,
+   "ZH": 0.3174956738948822
+  },
+  "random_full": {
+   "EN": 0.0014849184080958366,
+   "ZH": -0.002290563890710473
+  }
+ },
+ "note": "random_students 与 crippled 同结构、同层位，仅学生权重初始化不同；random_full 为随机整网参照。单次测量，趋势以余弦/top5 为准。"
+}

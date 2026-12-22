@@ -1,0 +1,101 @@
+loading tokenizer ...
+loading 1.7B (bf16, cuda, eager) ...
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 5/311 [00:00<00:06, 49.31it/s]
+Loading weights:   3%|▎         | 10/311 [00:00<00:07, 40.81it/s]
+Loading weights:   7%|▋         | 22/311 [00:00<00:04, 60.95it/s]
+Loading weights:  11%|█         | 33/311 [00:00<00:04, 65.49it/s]
+Loading weights:  14%|█▍        | 43/311 [00:00<00:03, 72.08it/s]
+Loading weights:  18%|█▊        | 55/311 [00:00<00:03, 81.51it/s]
+Loading weights:  21%|██        | 64/311 [00:00<00:03, 80.68it/s]
+Loading weights:  23%|██▎       | 73/311 [00:01<00:03, 72.46it/s]
+Loading weights:  26%|██▌       | 81/311 [00:01<00:03, 70.09it/s]
+Loading weights:  29%|██▊       | 89/311 [00:01<00:03, 67.51it/s]
+Loading weights:  32%|███▏      | 100/311 [00:01<00:02, 74.19it/s]
+Loading weights:  35%|███▍      | 108/311 [00:01<00:02, 67.86it/s]
+Loading weights:  38%|███▊      | 117/311 [00:01<00:03, 61.93it/s]
+Loading weights:  42%|████▏     | 130/311 [00:01<00:02, 62.88it/s]
+Loading weights:  46%|████▌     | 143/311 [00:02<00:02, 73.78it/s]
+Loading weights:  49%|████▉     | 152/311 [00:02<00:02, 68.36it/s]
+Loading weights:  53%|█████▎    | 164/311 [00:02<00:02, 73.50it/s]
+Loading weights:  55%|█████▌    | 172/311 [00:02<00:02, 53.61it/s]
+Loading weights:  60%|█████▉    | 186/311 [00:02<00:01, 66.91it/s]
+Loading weights:  62%|██████▏   | 194/311 [00:02<00:01, 65.96it/s]
+Loading weights:  65%|██████▍   | 202/311 [00:03<00:01, 63.55it/s]
+Loading weights:  68%|██████▊   | 210/311 [00:03<00:01, 61.51it/s]
+Loading weights:  70%|███████   | 218/311 [00:03<00:01, 65.38it/s]
+Loading weights:  72%|███████▏  | 225/311 [00:03<00:01, 62.25it/s]
+Loading weights:  75%|███████▍  | 232/311 [00:03<00:01, 59.29it/s]
+Loading weights:  77%|███████▋  | 240/311 [00:03<00:01, 53.81it/s]
+Loading weights:  81%|████████  | 252/311 [00:03<00:01, 57.89it/s]
+Loading weights:  85%|████████▍ | 263/311 [00:03<00:00, 68.85it/s]
+Loading weights:  87%|████████▋ | 271/311 [00:04<00:00, 67.86it/s]
+Loading weights:  90%|████████▉ | 279/311 [00:04<00:00, 65.65it/s]
+Loading weights:  92%|█████████▏| 286/311 [00:04<00:00, 55.51it/s]
+Loading weights:  95%|█████████▍| 295/311 [00:04<00:00, 56.85it/s]
+Loading weights:  98%|█████████▊| 306/311 [00:04<00:00, 68.37it/s]
+Loading weights: 100%|██████████| 311/311 [00:04<00:00, 66.31it/s]
+layers=28, hidden=2048, intermediate=6144, total=1,720,574,976
+per-layer attn params=12,583,168, ffn params=37,748,736
+capturing teacher I/O on corpus ...
+calibration tokens T=336
+
+===== train FFN students =====
+  L3 ffn recon cos=0.723 wall=1.00s
+  L4 ffn recon cos=0.719 wall=0.19s
+  L6 ffn recon cos=0.715 wall=0.22s
+  L7 ffn recon cos=0.715 wall=0.20s
+  L8 ffn recon cos=0.711 wall=0.17s
+  L11 ffn recon cos=0.707 wall=0.19s
+  L12 ffn recon cos=0.715 wall=0.20s
+  L13 ffn recon cos=0.703 wall=0.18s
+  L15 ffn recon cos=0.699 wall=0.18s
+  L16 ffn recon cos=0.641 wall=0.18s
+  L17 ffn recon cos=0.684 wall=0.18s
+  L18 ffn recon cos=0.695 wall=0.18s
+  L19 ffn recon cos=0.668 wall=0.17s
+  L20 ffn recon cos=0.695 wall=0.18s
+  L21 ffn recon cos=0.684 wall=0.17s
+  L22 ffn recon cos=0.723 wall=0.20s
+  L23 ffn recon cos=0.707 wall=0.17s
+  L25 ffn recon cos=0.699 wall=0.17s
+
+===== train attention low-rank students =====
+  L1 q=0.887 k=0.922 v=0.820 o=0.809
+  L3 q=0.898 k=0.859 v=0.773 o=0.805
+  L4 q=0.879 k=0.883 v=0.773 o=0.754
+  L5 q=0.883 k=0.879 v=0.785 o=0.773
+  L6 q=0.898 k=0.863 v=0.785 o=0.805
+  L7 q=0.883 k=0.879 v=0.777 o=0.781
+  L8 q=0.883 k=0.812 v=0.738 o=0.824
+  L10 q=0.887 k=0.859 v=0.766 o=0.809
+  L11 q=0.906 k=0.863 v=0.773 o=0.730
+  L12 q=0.895 k=0.820 v=0.691 o=0.801
+  L13 q=0.902 k=0.848 v=0.703 o=0.801
+  L15 q=0.898 k=0.898 v=0.777 o=0.797
+  L16 q=0.906 k=0.879 v=0.801 o=0.828
+  L17 q=0.906 k=0.906 v=0.793 o=0.816
+  L18 q=0.910 k=0.898 v=0.797 o=0.848
+  L19 q=0.902 k=0.898 v=0.785 o=0.809
+  L20 q=0.910 k=0.887 v=0.773 o=0.836
+  L21 q=0.895 k=0.875 v=0.758 o=0.816
+  L22 q=0.902 k=0.883 v=0.766 o=0.812
+  L23 q=0.898 k=0.883 v=0.746 o=0.805
+  L25 q=0.918 k=0.887 v=0.734 o=0.871
+  L26 q=0.891 k=0.879 v=0.750 o=0.793
+
+===== arm baseline =====
+  EN ppl=45.6 rel=+0.00 cos=1.000 top5=1.000
+  ZH ppl=75.7 rel=+0.00 cos=1.000 top5=1.000
+
+===== arm e34combo =====
+  EN ppl=2717497.0 rel=+59601.21 cos=-0.701 top5=0.067
+  ZH ppl=5995408.2 rel=+79238.22 cos=-0.677 top5=0.008
+
+===== arm e35combo =====
+  EN ppl=2829293.0 rel=+62053.20 cos=-0.610 top5=0.000
+  ZH ppl=192333.4 rel=+2541.00 cos=-0.776 top5=0.100
+
+saved C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_e35_attn_lowrank_combo.json
+training wall: FFN 4.4s, attn 13.5s, total 17.9s

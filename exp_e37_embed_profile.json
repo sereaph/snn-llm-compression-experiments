@@ -1,0 +1,190 @@
+{
+ "model_path": "D:\\models\\Qwen3-1.7B",
+ "device": "cpu",
+ "dtype": "fp32 (statistics); teacher not resident",
+ "config": {
+  "vocab_size": 151936,
+  "hidden_size": 2048,
+  "num_hidden_layers": 28,
+  "intermediate_size": 6144
+ },
+ "tie_check": {
+  "tied_equal": true,
+  "head_allclose": true,
+  "max_abs_diff": 0.0,
+  "note": "embed_tokens 与 lm_head 逐元素相同（tied）；展平余弦受大向量归约数值误差影响，不引用"
+ },
+ "embed_params": 311164928,
+ "embed_bf16_mb": 622.33,
+ "embed_frac_of_total": 0.1808493860136206,
+ "total_params_ref": 1720574976,
+ "real_token_count": 68,
+ "ranks": [
+  32,
+  64,
+  128,
+  192,
+  256,
+  384,
+  512,
+  768,
+  1024
+ ],
+ "rank_scan": [
+  {
+   "rank": 32,
+   "retained_energy": 0.1018819036762899,
+   "recon_cosine": 0.2495512068271637,
+   "recon_rel_l2": 0.9581419825553894,
+   "recon_n": 68,
+   "params": 4927488,
+   "params_rel_vs_embed": 0.0158356149957877,
+   "bf16_mb": 9.85,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 4927488,
+   "head_mac_reduction": 0.9841643850042123
+  },
+  {
+   "rank": 64,
+   "retained_energy": 0.13508383143992073,
+   "recon_cosine": 0.28940629959106445,
+   "recon_rel_l2": 0.9479705691337585,
+   "recon_n": 68,
+   "params": 9854976,
+   "params_rel_vs_embed": 0.0316712299915754,
+   "bf16_mb": 19.71,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 9854976,
+   "head_mac_reduction": 0.9683287700084247
+  },
+  {
+   "rank": 128,
+   "retained_energy": 0.19110428272651417,
+   "recon_cosine": 0.34497156739234924,
+   "recon_rel_l2": 0.9307642579078674,
+   "recon_n": 68,
+   "params": 19709952,
+   "params_rel_vs_embed": 0.0633424599831508,
+   "bf16_mb": 39.42,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 19709952,
+   "head_mac_reduction": 0.9366575400168492
+  },
+  {
+   "rank": 192,
+   "retained_energy": 0.23806409136447226,
+   "recon_cosine": 0.3975018560886383,
+   "recon_rel_l2": 0.9107025265693665,
+   "recon_n": 68,
+   "params": 29564928,
+   "params_rel_vs_embed": 0.0950136899747262,
+   "bf16_mb": 59.13,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 29564928,
+   "head_mac_reduction": 0.9049863100252737
+  },
+  {
+   "rank": 256,
+   "retained_energy": 0.27997571856966563,
+   "recon_cosine": 0.44597822427749634,
+   "recon_rel_l2": 0.8887435793876648,
+   "recon_n": 68,
+   "params": 39419904,
+   "params_rel_vs_embed": 0.1266849199663016,
+   "bf16_mb": 78.84,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 39419904,
+   "head_mac_reduction": 0.8733150800336984
+  },
+  {
+   "rank": 384,
+   "retained_energy": 0.35554164956429457,
+   "recon_cosine": 0.5185785889625549,
+   "recon_rel_l2": 0.8488788604736328,
+   "recon_n": 68,
+   "params": 59129856,
+   "params_rel_vs_embed": 0.1900273799494524,
+   "bf16_mb": 118.26,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 59129856,
+   "head_mac_reduction": 0.8099726200505476
+  },
+  {
+   "rank": 512,
+   "retained_energy": 0.42429331198237197,
+   "recon_cosine": 0.5761061310768127,
+   "recon_rel_l2": 0.8103721141815186,
+   "recon_n": 68,
+   "params": 78839808,
+   "params_rel_vs_embed": 0.2533698399326032,
+   "bf16_mb": 157.68,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 78839808,
+   "head_mac_reduction": 0.7466301600673968
+  },
+  {
+   "rank": 768,
+   "retained_energy": 0.5486750527923223,
+   "recon_cosine": 0.6682981848716736,
+   "recon_rel_l2": 0.734006404876709,
+   "recon_n": 68,
+   "params": 118259712,
+   "params_rel_vs_embed": 0.3800547598989048,
+   "bf16_mb": 236.52,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 118259712,
+   "head_mac_reduction": 0.6199452401010952
+  },
+  {
+   "rank": 1024,
+   "retained_energy": 0.6603005618129234,
+   "recon_cosine": 0.7442413568496704,
+   "recon_rel_l2": 0.6531474590301514,
+   "recon_n": 68,
+   "params": 157679616,
+   "params_rel_vs_embed": 0.5067396798652064,
+   "bf16_mb": 315.36,
+   "head_mac_orig": 311164928,
+   "head_mac_low": 157679616,
+   "head_mac_reduction": 0.4932603201347936
+  }
+ ],
+ "energy_curve": {
+  "16": 0.0827472975579838,
+  "32": 0.1018819036762899,
+  "64": 0.13508383143992073,
+  "128": 0.19110428272651417,
+  "256": 0.27997571856966563,
+  "512": 0.42429331198237197,
+  "1024": 0.6603005618129234,
+  "1536": 0.8537722713390348,
+  "2048": 1.0
+ },
+ "nearest_neighbor": {
+  "nn_wall_s": 314.36,
+  "mean": 0.5634417533874512,
+  "median": 0.5689291954040527,
+  "p10": 0.32297447323799133,
+  "p90": 0.7890350222587585,
+  "max": 1.0000007152557373,
+  "threshold_counts": {
+   ">0.9": 2826,
+   ">0.95": 2425,
+   ">0.97": 2314,
+   ">0.99": 2254
+  },
+  "threshold_frac": {
+   ">0.9": 0.018599936815501265,
+   ">0.95": 0.015960667649536648,
+   ">0.97": 0.015230096882898062,
+   ">0.99": 0.014835193765796124
+  }
+ },
+ "svd_wall_s": 21.21,
+ "total_wall_s": 350.82,
+ "limitations": [
+  "重建余弦仅在两条固定提示词的少量真实 token 上单次测量，未见 token 与跨文本泛化未验",
+  "近邻高余弦只代表向量接近，不等于可安全合并 token；合并对 LM 质量的影响需导入语料后端到端评测",
+  "本脚本不训练、不整网前向；嵌入查表不耗 GEMM 算力，低秩只减输出头 GEMM 与权重体积"
+ ]
+}

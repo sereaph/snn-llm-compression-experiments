@@ -1,0 +1,114 @@
+loading tokenizer ...
+loading 1.7B (bf16, cuda, eager) ...
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   1%|▏         | 4/311 [00:00<00:08, 35.13it/s]
+Loading weights:   3%|▎         | 10/311 [00:00<00:06, 44.68it/s]
+Loading weights:   7%|▋         | 21/311 [00:00<00:05, 56.94it/s]
+Loading weights:  11%|█         | 34/311 [00:00<00:03, 70.35it/s]
+Loading weights:  14%|█▍        | 43/311 [00:00<00:04, 64.79it/s]
+Loading weights:  17%|█▋        | 54/311 [00:00<00:03, 71.94it/s]
+Loading weights:  20%|█▉        | 62/311 [00:00<00:03, 70.77it/s]
+Loading weights:  23%|██▎       | 70/311 [00:01<00:03, 67.47it/s]
+Loading weights:  25%|██▍       | 77/311 [00:01<00:03, 68.10it/s]
+Loading weights:  28%|██▊       | 87/311 [00:01<00:03, 57.99it/s]
+Loading weights:  32%|███▏      | 100/311 [00:01<00:03, 64.60it/s]
+Loading weights:  36%|███▌      | 111/311 [00:01<00:03, 65.98it/s]
+Loading weights:  38%|███▊      | 119/311 [00:01<00:03, 59.56it/s]
+Loading weights:  42%|████▏     | 132/311 [00:02<00:02, 68.98it/s]
+Loading weights:  46%|████▌     | 143/311 [00:02<00:02, 66.58it/s]
+Loading weights:  50%|████▉     | 155/311 [00:02<00:02, 68.77it/s]
+Loading weights:  52%|█████▏    | 162/311 [00:02<00:02, 64.66it/s]
+Loading weights:  56%|█████▋    | 175/311 [00:02<00:01, 72.25it/s]
+Loading weights:  59%|█████▉    | 183/311 [00:02<00:01, 70.11it/s]
+Loading weights:  61%|██████▏   | 191/311 [00:02<00:01, 65.92it/s]
+Loading weights:  64%|██████▍   | 199/311 [00:03<00:01, 60.91it/s]
+Loading weights:  67%|██████▋   | 207/311 [00:03<00:01, 61.26it/s]
+Loading weights:  70%|███████   | 219/311 [00:03<00:01, 69.31it/s]
+Loading weights:  73%|███████▎  | 226/311 [00:03<00:01, 62.14it/s]
+Loading weights:  75%|███████▍  | 233/311 [00:03<00:01, 59.94it/s]
+Loading weights:  78%|███████▊  | 242/311 [00:03<00:01, 58.35it/s]
+Loading weights:  81%|████████▏ | 253/311 [00:03<00:00, 68.33it/s]
+Loading weights:  84%|████████▍ | 261/311 [00:04<00:00, 63.99it/s]
+Loading weights:  86%|████████▌ | 268/311 [00:04<00:00, 60.22it/s]
+Loading weights:  88%|████████▊ | 275/311 [00:04<00:00, 59.48it/s]
+Loading weights:  91%|█████████ | 282/311 [00:04<00:00, 48.07it/s]
+Loading weights:  96%|█████████▌| 298/311 [00:04<00:00, 61.17it/s]
+Loading weights: 100%|██████████| 311/311 [00:04<00:00, 65.40it/s]
+layers=28, hidden=2048, inter=6144, vocab=151936, teacher FFN=37,748,736
+capturing teacher corpus I/O ...
+corpus tokens per layer: 336
+
+===== layer 3 =====
+r=0.05  h=461   train=0.777 val=0.535 recon=0.336 EN ppl=79.0 cos=0.997 ZH ppl=89.9 cos=0.794
+r=0.1   h=922   train=0.875 val=0.555 recon=0.348 EN ppl=73.1 cos=0.811 ZH ppl=85.4 cos=0.997
+
+===== layer 4 =====
+r=0.05  h=461   train=0.793 val=0.402 recon=0.201 EN ppl=39.4 cos=0.995 ZH ppl=91.6 cos=0.976
+r=0.1   h=922   train=0.887 val=0.424 recon=0.216 EN ppl=39.0 cos=0.995 ZH ppl=92.7 cos=0.976
+
+===== layer 6 =====
+r=0.05  h=461   train=0.785 val=0.428 recon=0.146 EN ppl=83.3 cos=0.998 ZH ppl=81.6 cos=0.999
+r=0.1   h=922   train=0.875 val=0.449 recon=0.165 EN ppl=72.7 cos=0.998 ZH ppl=73.1 cos=0.999
+
+===== layer 7 =====
+r=0.05  h=461   train=0.785 val=0.467 recon=0.207 EN ppl=64.1 cos=0.913 ZH ppl=74.6 cos=0.984
+r=0.1   h=922   train=0.875 val=0.492 recon=0.222 EN ppl=64.9 cos=0.998 ZH ppl=80.0 cos=0.984
+
+===== layer 8 =====
+r=0.05  h=461   train=0.770 val=0.480 recon=0.229 EN ppl=59.4 cos=0.998 ZH ppl=71.1 cos=0.574
+r=0.1   h=922   train=0.859 val=0.508 recon=0.248 EN ppl=55.4 cos=0.998 ZH ppl=68.7 cos=0.941
+
+===== layer 11 =====
+r=0.05  h=461   train=0.746 val=0.566 recon=0.332 EN ppl=48.6 cos=0.999 ZH ppl=71.8 cos=0.999
+r=0.1   h=922   train=0.824 val=0.594 recon=0.342 EN ppl=45.3 cos=0.999 ZH ppl=69.5 cos=0.999
+
+===== layer 12 =====
+r=0.05  h=461   train=0.758 val=0.531 recon=0.352 EN ppl=47.8 cos=0.999 ZH ppl=77.7 cos=0.999
+r=0.1   h=922   train=0.836 val=0.562 recon=0.371 EN ppl=46.1 cos=0.999 ZH ppl=76.5 cos=1.000
+
+===== layer 13 =====
+r=0.05  h=461   train=0.754 val=0.512 recon=0.275 EN ppl=51.6 cos=0.999 ZH ppl=78.6 cos=0.932
+r=0.1   h=922   train=0.836 val=0.535 recon=0.297 EN ppl=48.4 cos=0.999 ZH ppl=77.3 cos=0.937
+
+===== layer 15 =====
+r=0.05  h=461   train=0.734 val=0.551 recon=0.354 EN ppl=46.5 cos=0.999 ZH ppl=75.3 cos=1.000
+r=0.1   h=922   train=0.816 val=0.578 recon=0.369 EN ppl=45.0 cos=0.998 ZH ppl=74.9 cos=0.999
+
+===== layer 16 =====
+r=0.05  h=461   train=0.680 val=0.473 recon=0.285 EN ppl=65.5 cos=0.998 ZH ppl=86.7 cos=0.956
+r=0.1   h=922   train=0.766 val=0.516 recon=0.326 EN ppl=63.2 cos=0.998 ZH ppl=87.6 cos=0.957
+
+===== layer 17 =====
+r=0.05  h=461   train=0.711 val=0.598 recon=0.410 EN ppl=47.7 cos=0.997 ZH ppl=75.2 cos=0.959
+r=0.1   h=922   train=0.781 val=0.621 recon=0.414 EN ppl=47.4 cos=0.997 ZH ppl=77.4 cos=0.959
+
+===== layer 18 =====
+r=0.05  h=461   train=0.727 val=0.570 recon=0.377 EN ppl=56.6 cos=0.997 ZH ppl=70.0 cos=0.999
+r=0.1   h=922   train=0.809 val=0.594 recon=0.385 EN ppl=56.2 cos=0.998 ZH ppl=70.6 cos=0.999
+
+===== layer 19 =====
+r=0.05  h=461   train=0.699 val=0.543 recon=0.324 EN ppl=62.4 cos=0.996 ZH ppl=68.3 cos=0.977
+r=0.1   h=922   train=0.777 val=0.570 recon=0.330 EN ppl=62.7 cos=0.996 ZH ppl=68.1 cos=0.644
+
+===== layer 20 =====
+r=0.05  h=461   train=0.715 val=0.598 recon=0.363 EN ppl=57.3 cos=0.998 ZH ppl=101.5 cos=0.934
+r=0.1   h=922   train=0.781 val=0.621 recon=0.359 EN ppl=56.7 cos=0.998 ZH ppl=106.9 cos=0.934
+
+===== layer 21 =====
+r=0.05  h=461   train=0.707 val=0.598 recon=0.334 EN ppl=58.8 cos=0.997 ZH ppl=95.7 cos=0.954
+r=0.1   h=922   train=0.773 val=0.617 recon=0.330 EN ppl=57.7 cos=0.998 ZH ppl=99.4 cos=0.954
+
+===== layer 22 =====
+r=0.05  h=461   train=0.742 val=0.652 recon=0.432 EN ppl=53.2 cos=0.999 ZH ppl=77.0 cos=0.999
+r=0.1   h=922   train=0.793 val=0.676 recon=0.447 EN ppl=53.1 cos=0.999 ZH ppl=77.7 cos=0.999
+
+===== layer 23 =====
+r=0.05  h=461   train=0.723 val=0.625 recon=0.383 EN ppl=57.7 cos=0.999 ZH ppl=68.5 cos=0.999
+r=0.1   h=922   train=0.781 val=0.645 recon=0.377 EN ppl=57.6 cos=0.999 ZH ppl=69.6 cos=0.999
+
+===== layer 25 =====
+r=0.05  h=461   train=0.715 val=0.633 recon=0.371 EN ppl=64.6 cos=0.998 ZH ppl=86.6 cos=0.998
+r=0.1   h=922   train=0.758 val=0.656 recon=0.385 EN ppl=64.6 cos=0.998 ZH ppl=87.8 cos=0.998
+
+saved C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_e32_healthy_aggressive.json

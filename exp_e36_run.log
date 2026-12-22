@@ -1,0 +1,49 @@
+loading tokenizer / teacher ...
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 12/311 [00:00<00:03, 86.29it/s]
+Loading weights:   7%|▋         | 21/311 [00:00<00:03, 79.49it/s]
+Loading weights:  10%|▉         | 30/311 [00:00<00:04, 64.85it/s]
+Loading weights:  15%|█▍        | 46/311 [00:00<00:03, 85.21it/s]
+Loading weights:  18%|█▊        | 55/311 [00:00<00:03, 75.54it/s]
+Loading weights:  22%|██▏       | 67/311 [00:00<00:03, 76.12it/s]
+Loading weights:  24%|██▍       | 75/311 [00:00<00:03, 76.36it/s]
+Loading weights:  28%|██▊       | 87/311 [00:01<00:03, 70.67it/s]
+Loading weights:  31%|███       | 96/311 [00:01<00:02, 72.81it/s]
+Loading weights:  35%|███▌      | 110/311 [00:01<00:02, 72.90it/s]
+Loading weights:  39%|███▊      | 120/311 [00:01<00:02, 73.28it/s]
+Loading weights:  42%|████▏     | 130/311 [00:01<00:02, 72.02it/s]
+Loading weights:  44%|████▍     | 138/311 [00:01<00:02, 70.77it/s]
+Loading weights:  47%|████▋     | 146/311 [00:02<00:02, 68.50it/s]
+Loading weights:  50%|████▉     | 155/311 [00:02<00:02, 70.50it/s]
+Loading weights:  52%|█████▏    | 163/311 [00:02<00:02, 62.66it/s]
+Loading weights:  55%|█████▍    | 171/311 [00:02<00:02, 58.36it/s]
+Loading weights:  59%|█████▉    | 184/311 [00:02<00:01, 73.94it/s]
+Loading weights:  62%|██████▏   | 192/311 [00:02<00:01, 68.01it/s]
+Loading weights:  64%|██████▍   | 200/311 [00:02<00:01, 65.45it/s]
+Loading weights:  68%|██████▊   | 210/311 [00:02<00:01, 64.65it/s]
+Loading weights:  71%|███████   | 220/311 [00:03<00:01, 63.24it/s]
+Loading weights:  75%|███████▍  | 232/311 [00:03<00:01, 63.90it/s]
+Loading weights:  78%|███████▊  | 243/311 [00:03<00:01, 64.86it/s]
+Loading weights:  82%|████████▏ | 254/311 [00:03<00:00, 65.28it/s]
+Loading weights:  85%|████████▍ | 264/311 [00:03<00:00, 61.99it/s]
+Loading weights:  89%|████████▊ | 276/311 [00:04<00:00, 63.60it/s]
+Loading weights:  92%|█████████▏| 287/311 [00:04<00:00, 70.47it/s]
+Loading weights:  95%|█████████▌| 296/311 [00:04<00:00, 65.47it/s]
+Loading weights:  97%|█████████▋| 303/311 [00:04<00:00, 66.28it/s]
+Loading weights: 100%|██████████| 311/311 [00:04<00:00, 70.30it/s]
+building random-init full model ...
+
+== 对照汇总 ==
+  teacher          EN ppl=45.6 cos=1.000 top5=1.000
+  teacher          ZH ppl=75.7 cos=1.000 top5=1.000
+  crippled         EN ppl=157968.1 cos=-0.373 top5=0.000
+  crippled         ZH ppl=121058.3 cos=-0.792 top5=0.067
+  random_students  EN ppl=17407819.1 cos=-0.322 top5=0.000
+  random_students  ZH ppl=94746768.2 cos=-0.309 top5=0.000
+  random_full      EN ppl=234648.2 cos=-0.002 top5=0.000
+  random_full      ZH ppl=181396.3 cos=0.001 top5=0.000
+
+ pairwise cos to crippled: {'random_students': {'EN': 0.19940543174743652, 'ZH': 0.3174956738948822}, 'random_full': {'EN': 0.0014849184080958366, 'ZH': -0.002290563890710473}}
+
+saved C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\exp_e36_random_control.json

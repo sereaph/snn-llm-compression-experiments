@@ -1,0 +1,21 @@
+[13:39:35] device=cuda:0 mode=lora max_steps=30 max_minutes=8.0
+[13:39:35] 已载入教师 logits：C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\crippled_model\checkpoints\teacher_prompt_logits.pt
+[13:39:35] 加载教师模型 ...
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   1%|          | 2/311 [00:00<00:16, 18.59it/s]Loading weights:   3%|▎         | 10/311 [00:00<00:06, 46.51it/s]Loading weights:   7%|▋         | 21/311 [00:00<00:04, 62.20it/s]Loading weights:  10%|█         | 32/311 [00:00<00:03, 69.88it/s]Loading weights:  14%|█▍        | 44/311 [00:00<00:03, 76.01it/s]Loading weights:  18%|█▊        | 55/311 [00:00<00:03, 78.65it/s]Loading weights:  22%|██▏       | 67/311 [00:00<00:02, 83.60it/s]Loading weights:  25%|██▌       | 78/311 [00:01<00:02, 83.24it/s]Loading weights:  28%|██▊       | 88/311 [00:01<00:02, 76.63it/s]Loading weights:  32%|███▏      | 98/311 [00:01<00:03, 69.85it/s]Loading weights:  35%|███▌      | 110/311 [00:01<00:02, 72.89it/s]Loading weights:  39%|███▉      | 121/311 [00:01<00:02, 70.56it/s]Loading weights:  42%|████▏     | 130/311 [00:01<00:02, 73.12it/s]Loading weights:  45%|████▌     | 140/311 [00:01<00:02, 75.85it/s]Loading weights:  48%|████▊     | 148/311 [00:02<00:02, 72.89it/s]Loading weights:  50%|█████     | 156/311 [00:02<00:02, 71.39it/s]Loading weights:  53%|█████▎    | 164/311 [00:02<00:02, 70.98it/s]Loading weights:  57%|█████▋    | 176/311 [00:02<00:02, 66.07it/s]Loading weights:  60%|█████▉    | 186/311 [00:02<00:01, 69.28it/s]Loading weights:  62%|██████▏   | 194/311 [00:02<00:01, 69.76it/s]Loading weights:  65%|██████▍   | 202/311 [00:02<00:01, 63.68it/s]Loading weights:  67%|██████▋   | 209/311 [00:02<00:01, 64.50it/s]Loading weights:  70%|███████   | 219/311 [00:03<00:01, 56.51it/s]Loading weights:  75%|███████▍  | 232/311 [00:03<00:01, 63.78it/s]Loading weights:  77%|███████▋  | 241/311 [00:03<00:01, 58.48it/s]Loading weights:  82%|████████▏ | 254/311 [00:03<00:00, 64.64it/s]Loading weights:  84%|████████▍ | 261/311 [00:03<00:00, 63.33it/s]Loading weights:  86%|████████▌ | 268/311 [00:03<00:00, 63.19it/s]Loading weights:  88%|████████▊ | 275/311 [00:04<00:00, 59.85it/s]Loading weights:  92%|█████████▏| 286/311 [00:04<00:00, 66.42it/s]Loading weights:  95%|█████████▌| 297/311 [00:04<00:00, 73.05it/s]Loading weights:  98%|█████████▊| 305/311 [00:04<00:00, 66.59it/s]Loading weights: 100%|██████████| 311/311 [00:04<00:00, 69.34it/s]
+[13:39:52] 残废结构已装配
+[13:39:52] 可训练参数 2,523,136（手工 LoRA r=8（88 个注意力学生投影））
+[13:39:53] 训练前评测：{"EN": {"ce": 11.9701, "ppl": 157968.05, "tokens": 34, "logits_cosine": -0.3943, "top5_overlap": 0.2}, "ZH": {"ce": 11.704, "ppl": 121058.26, "tokens": 40, "logits_cosine": -0.5705, "top5_overlap": 0.2}}
+[13:39:54] 语料 512 条，平均 125.5 tokens
+[13:39:55] step 1/30 loss=12.8793 gnorm=8.812 vram=4.69GB
+[13:39:59] step 5/30 loss=13.1765 gnorm=11.688 vram=4.70GB
+[13:40:03] step 10/30 loss=11.9789 gnorm=13.625 vram=4.70GB
+[13:40:03] step 10 评测：{"EN": {"ce": 11.7124, "ppl": 122071.74, "tokens": 34, "logits_cosine": -0.3875, "top5_overlap": 0.2}, "ZH": {"ce": 11.7813, "ppl": 130777.27, "tokens": 40, "logits_cosine": -0.574, "top5_overlap": 0.2}}
+[13:40:07] step 15/30 loss=12.9079 gnorm=57.500 vram=4.70GB
+[13:40:11] step 20/30 loss=12.9454 gnorm=13.000 vram=4.70GB
+[13:40:11] step 20 评测：{"EN": {"ce": 11.4069, "ppl": 89936.27, "tokens": 34, "logits_cosine": -0.3765, "top5_overlap": 0.2}, "ZH": {"ce": 12.0131, "ppl": 164904.78, "tokens": 40, "logits_cosine": -0.58, "top5_overlap": 0.0}}
+[13:40:15] step 25/30 loss=12.2687 gnorm=13.812 vram=4.70GB
+[13:40:20] step 30/30 loss=12.4217 gnorm=13.000 vram=4.70GB
+[13:40:20] step 30 评测：{"EN": {"ce": 11.0575, "ppl": 63414.84, "tokens": 34, "logits_cosine": -0.3615, "top5_overlap": 0.2}, "ZH": {"ce": 12.3657, "ppl": 234603.94, "tokens": 40, "logits_cosine": -0.5867, "top5_overlap": 0.0}}
+[13:40:20] 训练后评测：{"EN": {"ce": 11.0575, "ppl": 63414.84, "tokens": 34, "logits_cosine": -0.3615, "top5_overlap": 0.2}, "ZH": {"ce": 12.3657, "ppl": 234603.94, "tokens": 40, "logits_cosine": -0.5867, "top5_overlap": 0.0}}
+[13:40:20] 完成：30 步，检查点 C:\Users\hp\Doubao\chats\2026-11-14\new-chat\snn-feasibility\crippled_model\checkpoints\20261126_133935\last.pt
+[13:40:20] 已恢复教师原始 forward 引用。
